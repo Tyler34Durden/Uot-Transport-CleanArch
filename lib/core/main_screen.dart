@@ -9,6 +9,7 @@ import 'package:uot_transport/features/profile_feature/domain/usecases/logout_us
 import 'package:uot_transport/features/auth_feature/presentation/cubit/auth_cubit.dart' as clean;
 import 'package:uot_transport/features/auth_feature/presentation/screens/login_screen.dart' as clean;
 import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:uot_transport/core/app_colors.dart';
@@ -65,11 +66,13 @@ class _MainScreenState extends State<MainScreen> {
   // دالة لتحميل التوكن ومعرف المستخدم من SharedPreferences
   Future<void> _loadUserData() async {
     final prefs = await SharedPreferences.getInstance();
+    final token = await getIt<TokenStorage>().readAuthToken();
+    if (!mounted) return;
     setState(() {
-      _token = prefs.getString('auth_token') ?? '';
-      _userId = prefs.getInt('user_id') ?? 0; // مثلاً 0 كقيمة افتراضية
+      _token = token ?? '';
+      _userId = prefs.getInt('user_id') ?? 0;
     });
-    _logger.i('Loaded token: $_token, userId: $_userId');
+    _logger.i('Loaded session, userId: $_userId');
   }
 
   void _onItemTapped(int index) {

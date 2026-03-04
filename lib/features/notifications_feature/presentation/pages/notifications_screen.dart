@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:uot_transport/core/app_colors.dart';
 import 'package:uot_transport/core/core_widgets/back_header.dart';
 import 'package:uot_transport/core/core_widgets/dt_loading.dart';
 import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 
 import '../cubit/notifications_cubit.dart';
 import '../cubit/notifications_state.dart';
@@ -36,8 +36,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
   }
 
   Future<String?> _getToken() async {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getString('auth_token');
+    return getIt<TokenStorage>().readAuthToken();
   }
 
   @override

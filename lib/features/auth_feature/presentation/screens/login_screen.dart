@@ -236,16 +236,18 @@ class _LoginScreenState extends State<LoginScreen> {
                         SizedBox(height: inputSpacing * 0.8),
                         AppInput(
                           suffixIcon: const Icon(Icons.lock_rounded),
-                          onSuffixIconTap: () {
-                            setState(() {
-                              obscurePassword = !obscurePassword;
-                            });
-                          },
-                          prefixIcon: Icon(
-                            obscurePassword
-                                ? Icons.visibility_off_rounded
-                                : Icons.visibility_rounded,
-                            color: AppColors.textColor,
+                          prefixIcon: IconButton(
+                            onPressed: () {
+                              setState(() {
+                                obscurePassword = !obscurePassword;
+                              });
+                            },
+                            icon: Icon(
+                              obscurePassword
+                                  ? Icons.visibility_off_rounded
+                                  : Icons.visibility_rounded,
+                              color: AppColors.textColor,
+                            ),
                           ),
                           hintText: 'كلمة المرور',
                           textAlign: TextAlign.right,

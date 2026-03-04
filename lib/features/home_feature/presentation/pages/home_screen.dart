@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:uot_transport/core/app_colors.dart';
 import 'package:uot_transport/core/core_widgets/dt_loading.dart';
 import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:uot_transport/features/home_feature/presentation/cubit/home_cubit.dart';
 import 'package:uot_transport/features/home_feature/presentation/cubit/home_state.dart';
 import 'package:uot_transport/features/home_feature/presentation/widgets/home_slider.dart';
@@ -34,8 +34,7 @@ class _CleanHomeScreenState extends State<CleanHomeScreen> {
   }
 
   Future<void> _loadTokenOnly() async {
-    final prefs = await SharedPreferences.getInstance();
-    final loadedToken = prefs.getString('auth_token');
+    final loadedToken = await getIt<TokenStorage>().readAuthToken();
     if (!mounted) return;
     setState(() {
       token = loadedToken;

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:uot_transport/core/app_colors.dart';
 import 'package:uot_transport/core/core_widgets/back_header.dart';
 import 'package:uot_transport/core/core_widgets/dt_loading.dart';
 import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:uot_transport/core/widgets/app_button.dart';
 import 'package:uot_transport/core/widgets/app_text.dart';
 import 'package:uot_transport/features/trips_feature/presentation/cubit/trips_cubit.dart';
@@ -48,8 +48,7 @@ class _MyTripDetailsScreenState extends State<MyTripDetailsScreen> {
   }
 
   Future<void> _loadTokenOnly() async {
-    final prefs = await SharedPreferences.getInstance();
-    final loadedToken = prefs.getString('auth_token');
+    final loadedToken = await getIt<TokenStorage>().readAuthToken();
     if (!mounted) return;
     setState(() {
       _token = loadedToken;

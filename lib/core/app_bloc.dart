@@ -1,6 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'token_storage.dart';
+
 sealed class AppState {
   const AppState();
 }
@@ -21,13 +23,14 @@ class AppAuthenticated extends AppState {
 }
 
 class AppCubit extends Cubit<AppState> {
-  AppCubit(this._prefs) : super(const AppInitial());
+  AppCubit(this._prefs, this._tokenStorage) : super(const AppInitial());
 
   final SharedPreferences _prefs;
+  final TokenStorage _tokenStorage;
 
   /// Call once on app start (e.g., from SplashScreen) to decide where to navigate.
   Future<void> initialize() async {
-    final token = _prefs.getString('auth_token');
+    final token = await _tokenStorage.readAuthToken();
     final userId = _prefs.getInt('user_id');
 
     if (token == null || token.trim().isEmpty) {
@@ -39,15 +42,15 @@ class AppCubit extends Cubit<AppState> {
   }
 
   /// Call after login to update global state.
-  void setSession({required String token, required int userId}) {
-    _prefs.setString('auth_token', token);
-    _prefs.setInt('user_id', userId);
+  Future<void> setSession({required String token, required int userId}) async {
+    await _tokenStorage.writeAuthToken(token);
+    await _prefs.setInt('user_id', userId);
     emit(AppAuthenticated(token: token, userId: userId));
   }
 
   /// Clears local session and emits unauthenticated.
   Future<void> logout() async {
-    await _prefs.remove('auth_token');
+    await _tokenStorage.deleteAuthToken();
     await _prefs.remove('user_id');
     emit(const AppUnauthenticated());
   }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:uot_transport/features/home_feature/domain/entities/home_trip_entity.dart';
 import 'package:uot_transport/features/trips_feature/presentation/pages/my_trip_details_screen.dart';
 
@@ -10,8 +11,8 @@ class MyTripsWidget extends StatelessWidget {
   final HomeTripEntity trip;
 
   Future<void> _openDetails(BuildContext context) async {
-    final prefs = await SharedPreferences.getInstance();
-    final token = prefs.getString('auth_token') ?? '';
+    // Ensure session exists; token isn't passed here but MyTripDetailsScreen reads it.
+    await getIt<TokenStorage>().readAuthToken();
 
     Navigator.push(
       context,

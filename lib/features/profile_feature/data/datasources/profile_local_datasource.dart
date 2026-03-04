@@ -9,11 +9,10 @@ class ProfileLocalDataSource {
 
   final SharedPreferences _prefs;
 
-  static const _kToken = 'auth_token';
+  // Token is stored in secure storage (TokenStorage), not SharedPreferences.
   static const _kUserId = 'user_id';
   static const _kUserProfile = 'user_profile';
 
-  String? getToken() => _prefs.getString(_kToken);
   int? getUserId() => _prefs.getInt(_kUserId);
 
   UserProfileModel? getCachedProfile() {
@@ -35,9 +34,7 @@ class ProfileLocalDataSource {
   }
 
   Future<void> clearSession() async {
-    await _prefs.remove(_kToken);
     await _prefs.remove(_kUserProfile);
     await _prefs.remove(_kUserId);
   }
 }
-

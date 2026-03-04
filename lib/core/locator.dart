@@ -2,6 +2,8 @@ import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:uot_transport/core/api_service.dart';
+import 'package:uot_transport/core/token_storage.dart';
+import 'package:uot_transport/core/app_bloc.dart';
 import 'package:uot_transport/features/notifications_feature/data/datasources/notifications_remote_datasource.dart';
 import 'package:uot_transport/features/notifications_feature/data/repositories/notifications_repository_impl.dart';
 import 'package:uot_transport/features/notifications_feature/domain/repositories/notifications_repository.dart';
@@ -76,8 +78,10 @@ final GetIt getIt = GetIt.instance;
 
 void setupLocator({required SharedPreferences prefs}) {
   // Core services
-  getIt.registerLazySingleton<ApiService>(() => ApiService());
+  getIt.registerLazySingleton<TokenStorage>(() => SecureTokenStorage());
+  getIt.registerLazySingleton<ApiService>(() => ApiService(getIt<TokenStorage>()));
   getIt.registerLazySingleton<SharedPreferences>(() => prefs);
+  getIt.registerFactory<AppCubit>(() => AppCubit(getIt<SharedPreferences>(), getIt<TokenStorage>()));
 
   // ----------------------------
   // Clean-architecture Notifications DI
@@ -110,7 +114,7 @@ void setupLocator({required SharedPreferences prefs}) {
   // Clean-architecture Auth DI
   // ----------------------------
   getIt.registerLazySingleton<AuthRemoteDatasource>(() => AuthRemoteDatasource(getIt<ApiService>()));
-  getIt.registerLazySingleton<AuthRepository>(() => AuthRepositoryImpl(getIt<AuthRemoteDatasource>()));
+  getIt.registerLazySingleton<AuthRepository>(() => AuthRepositoryImpl(getIt<AuthRemoteDatasource>(), getIt<TokenStorage>()));
 
   getIt.registerLazySingleton<LoginUseCase>(() => LoginUseCase(getIt<AuthRepository>()));
   getIt.registerLazySingleton<RegisterUseCase>(() => RegisterUseCase(getIt<AuthRepository>()));
@@ -276,6 +280,7 @@ void setupLocator({required SharedPreferences prefs}) {
     () => ProfileRepositoryImpl(
       remote: getIt<ProfileRemoteDataSource>(),
       local: getIt<ProfileLocalDataSource>(),
+      tokenStorage: getIt<TokenStorage>(),
     ),
   );
 
@@ -298,3 +303,4 @@ void setupLocator({required SharedPreferences prefs}) {
     ),
   );
 }
+

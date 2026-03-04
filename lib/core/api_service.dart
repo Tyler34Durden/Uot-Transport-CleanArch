@@ -1,23 +1,23 @@
 import 'package:dio/dio.dart';
 import 'network_config.dart';
 import 'package:logger/logger.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+
+import 'token_storage.dart';
 
 class ApiService {
+  ApiService(this._tokenStorage);
+
+  final TokenStorage _tokenStorage;
   final Dio _dio = NetworkConfig.createDio();
   final Logger logger = Logger();
 
   Dio get dio => _dio;
 
-  Future<String?> _getTokenFromPrefs() async {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getString('auth_token');
-  }
+  Future<String?> _getToken() => _tokenStorage.readAuthToken();
 
   Future<Response> getRequest(String endpoint, {String? token, Map<String, dynamic>? queryParams}) async {
     if (token != null && token.trim().isEmpty) token = null;
-    token ??= await _getTokenFromPrefs();
-    print('Bearer token used in GET: $token');
+    token ??= await _getToken();
     try {
       final response = await _dio.get(
         endpoint,
@@ -41,8 +41,7 @@ class ApiService {
 
   Future<Response> postRequest(String endpoint, Map<String, dynamic> data, {String? token}) async {
     if (token != null && token.trim().isEmpty) token = null;
-    token ??= await _getTokenFromPrefs();
-    print('Bearer token used in POST: $token');
+    token ??= await _getToken();
     try {
       final response = await _dio.post(
         endpoint,
@@ -66,8 +65,7 @@ class ApiService {
 
   Future<Response> putRequest(String endpoint, Map<String, dynamic> data, {String? token}) async {
     if (token != null && token.trim().isEmpty) token = null;
-    token ??= await _getTokenFromPrefs();
-    print('Bearer token used in PUT: $token');
+    token ??= await _getToken();
     try {
       final response = await _dio.put(
         endpoint,
@@ -100,8 +98,7 @@ class ApiService {
 
   Future<Response> patchRequest(String endpoint, Map<String, dynamic> data, {String? token}) async {
     if (token != null && token.trim().isEmpty) token = null;
-    token ??= await _getTokenFromPrefs();
-    print('Bearer token used in PATCH: $token');
+    token ??= await _getToken();
     try {
       final response = await _dio.patch(
         endpoint,

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:uot_transport/core/app_colors.dart';
 import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:uot_transport/core/widgets/app_dropdown.dart';
 import 'package:uot_transport/features/trips_feature/presentation/cubit/trips_cubit.dart';
 import 'package:uot_transport/features/trips_feature/presentation/cubit/trips_state.dart';
@@ -31,7 +31,7 @@ class _TripSelectionWidgetState extends State<TripSelectionWidget> {
   }
 
   Future<void> _loadToken() async {
-    // Prefer token passed from parent. Fallback to prefs.
+    // Prefer token passed from parent. Fallback to secure storage.
     final passed = widget.token;
     if (passed != null && passed.trim().isNotEmpty) {
       setState(() {
@@ -47,12 +47,11 @@ class _TripSelectionWidgetState extends State<TripSelectionWidget> {
       return;
     }
 
-    final prefs = await SharedPreferences.getInstance();
-    final loadedToken = prefs.getString('auth_token');
+    final loadedToken = await getIt<TokenStorage>().readAuthToken();
     setState(() {
       token = loadedToken;
     });
-    if (loadedToken != null) {
+    if (loadedToken != null && loadedToken.isNotEmpty) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         getIt<TripsCubit>().fetchTripsByStations(
           startStationId: null,

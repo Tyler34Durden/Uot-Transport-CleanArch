@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:uot_transport/core/error/failures.dart';
+import 'package:uot_transport/core/token_storage.dart';
 
 import '../../domain/entities/user_profile_entity.dart';
 import '../../domain/repositories/profile_repository.dart';
@@ -13,37 +13,32 @@ class ProfileRepositoryImpl implements ProfileRepository {
   const ProfileRepositoryImpl({
     required ProfileRemoteDataSource remote,
     required ProfileLocalDataSource local,
+    required TokenStorage tokenStorage,
   })  : _remote = remote,
-        _local = local;
+        _local = local,
+        _tokenStorage = tokenStorage;
 
   final ProfileRemoteDataSource _remote;
   final ProfileLocalDataSource _local;
+  final TokenStorage _tokenStorage;
 
   @override
   ResultFuture<String?> getToken() async {
-    return Right(_local.getToken());
+    return Right(await _tokenStorage.readAuthToken());
   }
 
-  @override
-  ResultFuture<UserProfileEntity?> getCachedUserProfile() async {
-    final cached = _local.getCachedProfile();
-    return Right(cached?.toEntity());
-  }
-
-  String _tokenOrFail() {
-    final token = _local.getToken();
+  Future<String> _tokenOrFail() async {
+    final token = await _tokenStorage.readAuthToken();
     if (token == null || token.isEmpty) {
       throw const ApiFailure(message: 'غير موثق. تحتاج إلى تسجيل الدخول.', statusCode: 401);
     }
     return token;
   }
 
-  int _userIdOrFail() {
-    final userId = _local.getUserId();
-    if (userId == null || userId == 0) {
-      throw const ApiFailure(message: 'تعذر العثور على معرف المستخدم.', statusCode: 400);
-    }
-    return userId;
+  @override
+  ResultFuture<UserProfileEntity?> getCachedUserProfile() async {
+    final cached = _local.getCachedProfile();
+    return Right(cached?.toEntity());
   }
 
   Failure _mapError(dynamic e) {
@@ -64,7 +59,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
   @override
   ResultFuture<UserProfileEntity> fetchUserProfile({required int userId}) async {
     try {
-      final token = _tokenOrFail();
+      final token = await _tokenOrFail();
       final res = await _remote.fetchUserProfile(token: token, userId: userId);
       final data = res.data;
       if (data is! Map<String, dynamic>) {
@@ -88,7 +83,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
   @override
   ResultFuture<UserProfileEntity> updateUserPhone({required String phone}) async {
     try {
-      final token = _tokenOrFail();
+      final token = await _tokenOrFail();
       final cached = _local.getCachedProfile();
       if (cached == null) {
         return const Left(ApiFailure(message: 'بيانات المستخدم غير موجودة.', statusCode: 400));
@@ -126,7 +121,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
     required String passwordConfirmation,
   }) async {
     try {
-      final token = _tokenOrFail();
+      final token = await _tokenOrFail();
       final payload = {
         'currentPassword': currentPassword,
         'password': password,
@@ -145,23 +140,24 @@ class ProfileRepositoryImpl implements ProfileRepository {
 
   @override
   ResultVoid logout() async {
-    final token = _local.getToken();
     try {
+      final token = await _tokenStorage.readAuthToken();
       if (token != null && token.isNotEmpty) {
         await _remote.logout(token: token);
       }
-    } catch (e) {
+    } catch (_) {
       // best-effort: ignore remote failures
     }
 
+    await _tokenStorage.deleteAuthToken();
     await _local.clearSession();
     return const Right(null);
   }
 
   @override
   ResultVoid clearSession() async {
+    await _tokenStorage.deleteAuthToken();
     await _local.clearSession();
     return const Right(null);
   }
 }
-

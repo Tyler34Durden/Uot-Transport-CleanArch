@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:uot_transport/features/trips_feature/presentation/widgets/active_trips_widget.dart'
     as clean_trips;
 
@@ -33,10 +34,10 @@ class _ActiveTripsWidgetState extends State<ActiveTripsWidget> {
   }
 
   Future<void> _loadToken() async {
-    final prefs = await SharedPreferences.getInstance();
+    final t = await getIt<TokenStorage>().readAuthToken();
     if (!mounted) return;
     setState(() {
-      _token = prefs.getString('auth_token');
+      _token = t;
     });
   }
 

@@ -6,6 +6,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:uot_transport/core/error/failures.dart';
 import 'package:uot_transport/core/utilities.dart';
 
+import 'package:uot_transport/core/token_storage.dart';
+
 import '../datasources/auth_remote_datasource.dart';
 import '../../domain/entities/auth_login_request.dart';
 import '../../domain/entities/auth_login_response.dart';
@@ -17,28 +19,27 @@ import '../../domain/repositories/auth_repository.dart';
 
 class AuthRepositoryImpl implements AuthRepository {
   final AuthRemoteDatasource remote;
+  final TokenStorage _tokenStorage;
 
-  const AuthRepositoryImpl(this.remote);
+  const AuthRepositoryImpl(this.remote, this._tokenStorage);
 
   @override
-
   ResultFuture<StudentEntity> login(AuthLoginRequest request) async {
     try {
       final response = await remote.login(request);
 
       final data = response.data;
       if (data is! Map<String, dynamic>) {
-        throw {
-          'message': 'Invalid response format',
-          'statusCode': response.statusCode ?? 500
-        };
+        throw {'message': 'Invalid response format', 'statusCode': response.statusCode ?? 500};
       }
 
       final parsed = AuthLoginResponse.fromJson(data);
 
-      // Persist token + user id for the rest of the app.
+      // Persist token securely.
+      await _tokenStorage.writeAuthToken(parsed.token);
+
+      // Persist non-sensitive session fields for the rest of the app.
       final prefs = await SharedPreferences.getInstance();
-      await prefs.setString('auth_token', parsed.token);
       await prefs.setInt('user_id', parsed.user.id);
       await prefs.setString('user_profile', jsonEncode(parsed.user.toJson()));
 

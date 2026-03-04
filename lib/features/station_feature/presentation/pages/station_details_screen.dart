@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:uot_transport/core/widgets/app_text.dart' as clean_widgets;
 import 'package:uot_transport/core/app_colors.dart';
 import 'package:uot_transport/core/core_widgets/back_header.dart';
@@ -9,6 +8,7 @@ import 'package:uot_transport/features/trips_feature/presentation/widgets/active
 import 'package:uot_transport/features/station_feature/presentation/cubit/station_trips_cubit.dart';
 import 'package:uot_transport/features/station_feature/presentation/cubit/station_trips_state.dart';
 import 'package:uot_transport/core/locator.dart';
+import 'package:uot_transport/core/token_storage.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class StationDetailsScreen extends StatefulWidget {
@@ -31,8 +31,7 @@ class _StationDetailsScreenState extends State<StationDetailsScreen> {
   }
 
   Future<void> _loadToken() async {
-    final prefs = await SharedPreferences.getInstance();
-    final loaded = prefs.getString('auth_token');
+    final loaded = await getIt<TokenStorage>().readAuthToken();
     if (!mounted) return;
 
     setState(() {
