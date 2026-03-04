@@ -126,9 +126,6 @@ class _ChangeSeasonQrScreenState extends State<ChangeSeasonQrScreen> {
                       decoration: TextDecoration.underline,
                     ),
                     textAlign: TextAlign.right,
-                    onTap: () {
-                      // optional helper navigation
-                    },
                   ),
                   SizedBox(height: screenHeight * 0.04),
                   BlocBuilder<ChangeSeasonCubit, ChangeSeasonState>(

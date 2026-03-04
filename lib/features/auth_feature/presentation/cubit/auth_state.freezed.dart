@@ -28,6 +28,34 @@ mixin _$AuthState {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -42,6 +70,34 @@ mixin _$AuthState {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -56,6 +112,34 @@ mixin _$AuthState {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) =>
       throw _privateConstructorUsedError;
@@ -74,6 +158,12 @@ mixin _$AuthState {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -88,6 +178,12 @@ mixin _$AuthState {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -102,6 +198,12 @@ mixin _$AuthState {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) =>
       throw _privateConstructorUsedError;
@@ -178,6 +280,34 @@ class _$AuthInitialImpl implements _AuthInitial {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return initial();
   }
@@ -195,6 +325,34 @@ class _$AuthInitialImpl implements _AuthInitial {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return initial?.call();
   }
@@ -212,6 +370,34 @@ class _$AuthInitialImpl implements _AuthInitial {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (initial != null) {
@@ -236,6 +422,12 @@ class _$AuthInitialImpl implements _AuthInitial {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return initial(this);
   }
@@ -253,6 +445,12 @@ class _$AuthInitialImpl implements _AuthInitial {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return initial?.call(this);
   }
@@ -270,6 +468,12 @@ class _$AuthInitialImpl implements _AuthInitial {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (initial != null) {
@@ -334,6 +538,34 @@ class _$AuthLoadingImpl implements _AuthLoading {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return loading();
   }
@@ -351,6 +583,34 @@ class _$AuthLoadingImpl implements _AuthLoading {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return loading?.call();
   }
@@ -368,6 +628,34 @@ class _$AuthLoadingImpl implements _AuthLoading {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (loading != null) {
@@ -392,6 +680,12 @@ class _$AuthLoadingImpl implements _AuthLoading {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return loading(this);
   }
@@ -409,6 +703,12 @@ class _$AuthLoadingImpl implements _AuthLoading {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return loading?.call(this);
   }
@@ -426,6 +726,12 @@ class _$AuthLoadingImpl implements _AuthLoading {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (loading != null) {
@@ -517,6 +823,34 @@ class _$AuthFailureImpl implements _AuthFailure {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return failure(message);
   }
@@ -534,6 +868,34 @@ class _$AuthFailureImpl implements _AuthFailure {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return failure?.call(message);
   }
@@ -551,6 +913,34 @@ class _$AuthFailureImpl implements _AuthFailure {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (failure != null) {
@@ -575,6 +965,12 @@ class _$AuthFailureImpl implements _AuthFailure {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return failure(this);
   }
@@ -592,6 +988,12 @@ class _$AuthFailureImpl implements _AuthFailure {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return failure?.call(this);
   }
@@ -609,6 +1011,12 @@ class _$AuthFailureImpl implements _AuthFailure {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (failure != null) {
@@ -710,6 +1118,34 @@ class _$AuthLoginSuccessImpl implements _AuthLoginSuccess {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return loginSuccess(student);
   }
@@ -727,6 +1163,34 @@ class _$AuthLoginSuccessImpl implements _AuthLoginSuccess {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return loginSuccess?.call(student);
   }
@@ -744,6 +1208,34 @@ class _$AuthLoginSuccessImpl implements _AuthLoginSuccess {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (loginSuccess != null) {
@@ -768,6 +1260,12 @@ class _$AuthLoginSuccessImpl implements _AuthLoginSuccess {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return loginSuccess(this);
   }
@@ -785,6 +1283,12 @@ class _$AuthLoginSuccessImpl implements _AuthLoginSuccess {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return loginSuccess?.call(this);
   }
@@ -802,6 +1306,12 @@ class _$AuthLoginSuccessImpl implements _AuthLoginSuccess {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (loginSuccess != null) {
@@ -876,6 +1386,34 @@ class _$AuthRegisterSuccessImpl implements _AuthRegisterSuccess {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return registerSuccess();
   }
@@ -893,6 +1431,34 @@ class _$AuthRegisterSuccessImpl implements _AuthRegisterSuccess {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return registerSuccess?.call();
   }
@@ -910,6 +1476,34 @@ class _$AuthRegisterSuccessImpl implements _AuthRegisterSuccess {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (registerSuccess != null) {
@@ -934,6 +1528,12 @@ class _$AuthRegisterSuccessImpl implements _AuthRegisterSuccess {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return registerSuccess(this);
   }
@@ -951,6 +1551,12 @@ class _$AuthRegisterSuccessImpl implements _AuthRegisterSuccess {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return registerSuccess?.call(this);
   }
@@ -968,6 +1574,12 @@ class _$AuthRegisterSuccessImpl implements _AuthRegisterSuccess {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (registerSuccess != null) {
@@ -1033,6 +1645,34 @@ class _$AuthVerifyOtpSuccessImpl implements _AuthVerifyOtpSuccess {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return verifyOtpSuccess();
   }
@@ -1050,6 +1690,34 @@ class _$AuthVerifyOtpSuccessImpl implements _AuthVerifyOtpSuccess {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return verifyOtpSuccess?.call();
   }
@@ -1067,6 +1735,34 @@ class _$AuthVerifyOtpSuccessImpl implements _AuthVerifyOtpSuccess {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (verifyOtpSuccess != null) {
@@ -1091,6 +1787,12 @@ class _$AuthVerifyOtpSuccessImpl implements _AuthVerifyOtpSuccess {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return verifyOtpSuccess(this);
   }
@@ -1108,6 +1810,12 @@ class _$AuthVerifyOtpSuccessImpl implements _AuthVerifyOtpSuccess {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return verifyOtpSuccess?.call(this);
   }
@@ -1125,6 +1833,12 @@ class _$AuthVerifyOtpSuccessImpl implements _AuthVerifyOtpSuccess {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (verifyOtpSuccess != null) {
@@ -1192,6 +1906,34 @@ class _$AuthForgotPasswordSuccessImpl implements _AuthForgotPasswordSuccess {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return forgotPasswordSuccess();
   }
@@ -1209,6 +1951,34 @@ class _$AuthForgotPasswordSuccessImpl implements _AuthForgotPasswordSuccess {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return forgotPasswordSuccess?.call();
   }
@@ -1226,6 +1996,34 @@ class _$AuthForgotPasswordSuccessImpl implements _AuthForgotPasswordSuccess {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (forgotPasswordSuccess != null) {
@@ -1250,6 +2048,12 @@ class _$AuthForgotPasswordSuccessImpl implements _AuthForgotPasswordSuccess {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return forgotPasswordSuccess(this);
   }
@@ -1267,6 +2071,12 @@ class _$AuthForgotPasswordSuccessImpl implements _AuthForgotPasswordSuccess {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return forgotPasswordSuccess?.call(this);
   }
@@ -1284,6 +2094,12 @@ class _$AuthForgotPasswordSuccessImpl implements _AuthForgotPasswordSuccess {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (forgotPasswordSuccess != null) {
@@ -1351,6 +2167,34 @@ class _$AuthValidateOtpSuccessImpl implements _AuthValidateOtpSuccess {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return validateOtpSuccess();
   }
@@ -1368,6 +2212,34 @@ class _$AuthValidateOtpSuccessImpl implements _AuthValidateOtpSuccess {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return validateOtpSuccess?.call();
   }
@@ -1385,6 +2257,34 @@ class _$AuthValidateOtpSuccessImpl implements _AuthValidateOtpSuccess {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (validateOtpSuccess != null) {
@@ -1409,6 +2309,12 @@ class _$AuthValidateOtpSuccessImpl implements _AuthValidateOtpSuccess {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return validateOtpSuccess(this);
   }
@@ -1426,6 +2332,12 @@ class _$AuthValidateOtpSuccessImpl implements _AuthValidateOtpSuccess {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return validateOtpSuccess?.call(this);
   }
@@ -1443,6 +2355,12 @@ class _$AuthValidateOtpSuccessImpl implements _AuthValidateOtpSuccess {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (validateOtpSuccess != null) {
@@ -1510,6 +2428,34 @@ class _$AuthResetPasswordSuccessImpl implements _AuthResetPasswordSuccess {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return resetPasswordSuccess();
   }
@@ -1527,6 +2473,34 @@ class _$AuthResetPasswordSuccessImpl implements _AuthResetPasswordSuccess {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return resetPasswordSuccess?.call();
   }
@@ -1544,6 +2518,34 @@ class _$AuthResetPasswordSuccessImpl implements _AuthResetPasswordSuccess {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (resetPasswordSuccess != null) {
@@ -1568,6 +2570,12 @@ class _$AuthResetPasswordSuccessImpl implements _AuthResetPasswordSuccess {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return resetPasswordSuccess(this);
   }
@@ -1585,6 +2593,12 @@ class _$AuthResetPasswordSuccessImpl implements _AuthResetPasswordSuccess {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return resetPasswordSuccess?.call(this);
   }
@@ -1602,6 +2616,12 @@ class _$AuthResetPasswordSuccessImpl implements _AuthResetPasswordSuccess {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (resetPasswordSuccess != null) {
@@ -1669,6 +2689,34 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
     required TResult Function() validateOtpSuccess,
     required TResult Function() resetPasswordSuccess,
     required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
   }) {
     return seasonChangeRequired();
   }
@@ -1686,6 +2734,34 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
     TResult? Function()? validateOtpSuccess,
     TResult? Function()? resetPasswordSuccess,
     TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
   }) {
     return seasonChangeRequired?.call();
   }
@@ -1703,6 +2779,34 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
     TResult Function()? validateOtpSuccess,
     TResult Function()? resetPasswordSuccess,
     TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
     required TResult orElse(),
   }) {
     if (seasonChangeRequired != null) {
@@ -1727,6 +2831,12 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
         resetPasswordSuccess,
     required TResult Function(_AuthSeasonChangeRequired value)
         seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
   }) {
     return seasonChangeRequired(this);
   }
@@ -1744,6 +2854,12 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
     TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
   }) {
     return seasonChangeRequired?.call(this);
   }
@@ -1761,6 +2877,12 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
     TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
     TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
     TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
     required TResult orElse(),
   }) {
     if (seasonChangeRequired != null) {
@@ -1772,4 +2894,2069 @@ class _$AuthSeasonChangeRequiredImpl implements _AuthSeasonChangeRequired {
 
 abstract class _AuthSeasonChangeRequired implements AuthState {
   const factory _AuthSeasonChangeRequired() = _$AuthSeasonChangeRequiredImpl;
+}
+
+/// @nodoc
+abstract class _$$AuthLoginFormImplCopyWith<$Res> {
+  factory _$$AuthLoginFormImplCopyWith(
+          _$AuthLoginFormImpl value, $Res Function(_$AuthLoginFormImpl) then) =
+      __$$AuthLoginFormImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call(
+      {EmailInput email,
+      PasswordInput password,
+      FormzSubmissionStatus status,
+      String? message});
+}
+
+/// @nodoc
+class __$$AuthLoginFormImplCopyWithImpl<$Res>
+    extends _$AuthStateCopyWithImpl<$Res, _$AuthLoginFormImpl>
+    implements _$$AuthLoginFormImplCopyWith<$Res> {
+  __$$AuthLoginFormImplCopyWithImpl(
+      _$AuthLoginFormImpl _value, $Res Function(_$AuthLoginFormImpl) _then)
+      : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? email = null,
+    Object? password = null,
+    Object? status = null,
+    Object? message = freezed,
+  }) {
+    return _then(_$AuthLoginFormImpl(
+      email: null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as EmailInput,
+      password: null == password
+          ? _value.password
+          : password // ignore: cast_nullable_to_non_nullable
+              as PasswordInput,
+      status: null == status
+          ? _value.status
+          : status // ignore: cast_nullable_to_non_nullable
+              as FormzSubmissionStatus,
+      message: freezed == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AuthLoginFormImpl implements _AuthLoginForm {
+  const _$AuthLoginFormImpl(
+      {this.email = const EmailInput.pure(),
+      this.password = const PasswordInput.pure(),
+      this.status = FormzSubmissionStatus.initial,
+      this.message});
+
+  @override
+  @JsonKey()
+  final EmailInput email;
+  @override
+  @JsonKey()
+  final PasswordInput password;
+  @override
+  @JsonKey()
+  final FormzSubmissionStatus status;
+  @override
+  final String? message;
+
+  @override
+  String toString() {
+    return 'AuthState.loginForm(email: $email, password: $password, status: $status, message: $message)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AuthLoginFormImpl &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.password, password) ||
+                other.password == password) &&
+            (identical(other.status, status) || other.status == status) &&
+            (identical(other.message, message) || other.message == message));
+  }
+
+  @override
+  int get hashCode =>
+      Object.hash(runtimeType, email, password, status, message);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AuthLoginFormImplCopyWith<_$AuthLoginFormImpl> get copyWith =>
+      __$$AuthLoginFormImplCopyWithImpl<_$AuthLoginFormImpl>(this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() loading,
+    required TResult Function(String message) failure,
+    required TResult Function(StudentEntity student) loginSuccess,
+    required TResult Function() registerSuccess,
+    required TResult Function() verifyOtpSuccess,
+    required TResult Function() forgotPasswordSuccess,
+    required TResult Function() validateOtpSuccess,
+    required TResult Function() resetPasswordSuccess,
+    required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
+  }) {
+    return loginForm(email, password, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? loading,
+    TResult? Function(String message)? failure,
+    TResult? Function(StudentEntity student)? loginSuccess,
+    TResult? Function()? registerSuccess,
+    TResult? Function()? verifyOtpSuccess,
+    TResult? Function()? forgotPasswordSuccess,
+    TResult? Function()? validateOtpSuccess,
+    TResult? Function()? resetPasswordSuccess,
+    TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+  }) {
+    return loginForm?.call(email, password, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? loading,
+    TResult Function(String message)? failure,
+    TResult Function(StudentEntity student)? loginSuccess,
+    TResult Function()? registerSuccess,
+    TResult Function()? verifyOtpSuccess,
+    TResult Function()? forgotPasswordSuccess,
+    TResult Function()? validateOtpSuccess,
+    TResult Function()? resetPasswordSuccess,
+    TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (loginForm != null) {
+      return loginForm(email, password, status, message);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AuthInitial value) initial,
+    required TResult Function(_AuthLoading value) loading,
+    required TResult Function(_AuthFailure value) failure,
+    required TResult Function(_AuthLoginSuccess value) loginSuccess,
+    required TResult Function(_AuthRegisterSuccess value) registerSuccess,
+    required TResult Function(_AuthVerifyOtpSuccess value) verifyOtpSuccess,
+    required TResult Function(_AuthForgotPasswordSuccess value)
+        forgotPasswordSuccess,
+    required TResult Function(_AuthValidateOtpSuccess value) validateOtpSuccess,
+    required TResult Function(_AuthResetPasswordSuccess value)
+        resetPasswordSuccess,
+    required TResult Function(_AuthSeasonChangeRequired value)
+        seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
+  }) {
+    return loginForm(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AuthInitial value)? initial,
+    TResult? Function(_AuthLoading value)? loading,
+    TResult? Function(_AuthFailure value)? failure,
+    TResult? Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult? Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult? Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult? Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+  }) {
+    return loginForm?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AuthInitial value)? initial,
+    TResult Function(_AuthLoading value)? loading,
+    TResult Function(_AuthFailure value)? failure,
+    TResult Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (loginForm != null) {
+      return loginForm(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AuthLoginForm implements AuthState {
+  const factory _AuthLoginForm(
+      {final EmailInput email,
+      final PasswordInput password,
+      final FormzSubmissionStatus status,
+      final String? message}) = _$AuthLoginFormImpl;
+
+  EmailInput get email;
+  PasswordInput get password;
+  FormzSubmissionStatus get status;
+  String? get message;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$AuthLoginFormImplCopyWith<_$AuthLoginFormImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$AuthSignupFormImplCopyWith<$Res> {
+  factory _$$AuthSignupFormImplCopyWith(_$AuthSignupFormImpl value,
+          $Res Function(_$AuthSignupFormImpl) then) =
+      __$$AuthSignupFormImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call(
+      {FullNameInput fullName,
+      EmailInput email,
+      StrongPasswordInput password,
+      ConfirmPasswordInput confirmPassword,
+      FormzSubmissionStatus status,
+      String? message});
+}
+
+/// @nodoc
+class __$$AuthSignupFormImplCopyWithImpl<$Res>
+    extends _$AuthStateCopyWithImpl<$Res, _$AuthSignupFormImpl>
+    implements _$$AuthSignupFormImplCopyWith<$Res> {
+  __$$AuthSignupFormImplCopyWithImpl(
+      _$AuthSignupFormImpl _value, $Res Function(_$AuthSignupFormImpl) _then)
+      : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? fullName = null,
+    Object? email = null,
+    Object? password = null,
+    Object? confirmPassword = null,
+    Object? status = null,
+    Object? message = freezed,
+  }) {
+    return _then(_$AuthSignupFormImpl(
+      fullName: null == fullName
+          ? _value.fullName
+          : fullName // ignore: cast_nullable_to_non_nullable
+              as FullNameInput,
+      email: null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as EmailInput,
+      password: null == password
+          ? _value.password
+          : password // ignore: cast_nullable_to_non_nullable
+              as StrongPasswordInput,
+      confirmPassword: null == confirmPassword
+          ? _value.confirmPassword
+          : confirmPassword // ignore: cast_nullable_to_non_nullable
+              as ConfirmPasswordInput,
+      status: null == status
+          ? _value.status
+          : status // ignore: cast_nullable_to_non_nullable
+              as FormzSubmissionStatus,
+      message: freezed == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AuthSignupFormImpl implements _AuthSignupForm {
+  const _$AuthSignupFormImpl(
+      {this.fullName = const FullNameInput.pure(),
+      this.email = const EmailInput.pure(),
+      this.password = const StrongPasswordInput.pure(),
+      this.confirmPassword = const ConfirmPasswordInput.pure(),
+      this.status = FormzSubmissionStatus.initial,
+      this.message});
+
+  @override
+  @JsonKey()
+  final FullNameInput fullName;
+  @override
+  @JsonKey()
+  final EmailInput email;
+  @override
+  @JsonKey()
+  final StrongPasswordInput password;
+  @override
+  @JsonKey()
+  final ConfirmPasswordInput confirmPassword;
+  @override
+  @JsonKey()
+  final FormzSubmissionStatus status;
+  @override
+  final String? message;
+
+  @override
+  String toString() {
+    return 'AuthState.signupForm(fullName: $fullName, email: $email, password: $password, confirmPassword: $confirmPassword, status: $status, message: $message)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AuthSignupFormImpl &&
+            (identical(other.fullName, fullName) ||
+                other.fullName == fullName) &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.password, password) ||
+                other.password == password) &&
+            (identical(other.confirmPassword, confirmPassword) ||
+                other.confirmPassword == confirmPassword) &&
+            (identical(other.status, status) || other.status == status) &&
+            (identical(other.message, message) || other.message == message));
+  }
+
+  @override
+  int get hashCode => Object.hash(
+      runtimeType, fullName, email, password, confirmPassword, status, message);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AuthSignupFormImplCopyWith<_$AuthSignupFormImpl> get copyWith =>
+      __$$AuthSignupFormImplCopyWithImpl<_$AuthSignupFormImpl>(
+          this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() loading,
+    required TResult Function(String message) failure,
+    required TResult Function(StudentEntity student) loginSuccess,
+    required TResult Function() registerSuccess,
+    required TResult Function() verifyOtpSuccess,
+    required TResult Function() forgotPasswordSuccess,
+    required TResult Function() validateOtpSuccess,
+    required TResult Function() resetPasswordSuccess,
+    required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
+  }) {
+    return signupForm(
+        fullName, email, password, confirmPassword, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? loading,
+    TResult? Function(String message)? failure,
+    TResult? Function(StudentEntity student)? loginSuccess,
+    TResult? Function()? registerSuccess,
+    TResult? Function()? verifyOtpSuccess,
+    TResult? Function()? forgotPasswordSuccess,
+    TResult? Function()? validateOtpSuccess,
+    TResult? Function()? resetPasswordSuccess,
+    TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+  }) {
+    return signupForm?.call(
+        fullName, email, password, confirmPassword, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? loading,
+    TResult Function(String message)? failure,
+    TResult Function(StudentEntity student)? loginSuccess,
+    TResult Function()? registerSuccess,
+    TResult Function()? verifyOtpSuccess,
+    TResult Function()? forgotPasswordSuccess,
+    TResult Function()? validateOtpSuccess,
+    TResult Function()? resetPasswordSuccess,
+    TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (signupForm != null) {
+      return signupForm(
+          fullName, email, password, confirmPassword, status, message);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AuthInitial value) initial,
+    required TResult Function(_AuthLoading value) loading,
+    required TResult Function(_AuthFailure value) failure,
+    required TResult Function(_AuthLoginSuccess value) loginSuccess,
+    required TResult Function(_AuthRegisterSuccess value) registerSuccess,
+    required TResult Function(_AuthVerifyOtpSuccess value) verifyOtpSuccess,
+    required TResult Function(_AuthForgotPasswordSuccess value)
+        forgotPasswordSuccess,
+    required TResult Function(_AuthValidateOtpSuccess value) validateOtpSuccess,
+    required TResult Function(_AuthResetPasswordSuccess value)
+        resetPasswordSuccess,
+    required TResult Function(_AuthSeasonChangeRequired value)
+        seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
+  }) {
+    return signupForm(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AuthInitial value)? initial,
+    TResult? Function(_AuthLoading value)? loading,
+    TResult? Function(_AuthFailure value)? failure,
+    TResult? Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult? Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult? Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult? Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+  }) {
+    return signupForm?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AuthInitial value)? initial,
+    TResult Function(_AuthLoading value)? loading,
+    TResult Function(_AuthFailure value)? failure,
+    TResult Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (signupForm != null) {
+      return signupForm(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AuthSignupForm implements AuthState {
+  const factory _AuthSignupForm(
+      {final FullNameInput fullName,
+      final EmailInput email,
+      final StrongPasswordInput password,
+      final ConfirmPasswordInput confirmPassword,
+      final FormzSubmissionStatus status,
+      final String? message}) = _$AuthSignupFormImpl;
+
+  FullNameInput get fullName;
+  EmailInput get email;
+  StrongPasswordInput get password;
+  ConfirmPasswordInput get confirmPassword;
+  FormzSubmissionStatus get status;
+  String? get message;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$AuthSignupFormImplCopyWith<_$AuthSignupFormImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$AuthForgotPasswordFormImplCopyWith<$Res> {
+  factory _$$AuthForgotPasswordFormImplCopyWith(
+          _$AuthForgotPasswordFormImpl value,
+          $Res Function(_$AuthForgotPasswordFormImpl) then) =
+      __$$AuthForgotPasswordFormImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call({EmailInput email, FormzSubmissionStatus status, String? message});
+}
+
+/// @nodoc
+class __$$AuthForgotPasswordFormImplCopyWithImpl<$Res>
+    extends _$AuthStateCopyWithImpl<$Res, _$AuthForgotPasswordFormImpl>
+    implements _$$AuthForgotPasswordFormImplCopyWith<$Res> {
+  __$$AuthForgotPasswordFormImplCopyWithImpl(
+      _$AuthForgotPasswordFormImpl _value,
+      $Res Function(_$AuthForgotPasswordFormImpl) _then)
+      : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? email = null,
+    Object? status = null,
+    Object? message = freezed,
+  }) {
+    return _then(_$AuthForgotPasswordFormImpl(
+      email: null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as EmailInput,
+      status: null == status
+          ? _value.status
+          : status // ignore: cast_nullable_to_non_nullable
+              as FormzSubmissionStatus,
+      message: freezed == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AuthForgotPasswordFormImpl implements _AuthForgotPasswordForm {
+  const _$AuthForgotPasswordFormImpl(
+      {this.email = const EmailInput.pure(),
+      this.status = FormzSubmissionStatus.initial,
+      this.message});
+
+  @override
+  @JsonKey()
+  final EmailInput email;
+  @override
+  @JsonKey()
+  final FormzSubmissionStatus status;
+  @override
+  final String? message;
+
+  @override
+  String toString() {
+    return 'AuthState.forgotPasswordForm(email: $email, status: $status, message: $message)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AuthForgotPasswordFormImpl &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.status, status) || other.status == status) &&
+            (identical(other.message, message) || other.message == message));
+  }
+
+  @override
+  int get hashCode => Object.hash(runtimeType, email, status, message);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AuthForgotPasswordFormImplCopyWith<_$AuthForgotPasswordFormImpl>
+      get copyWith => __$$AuthForgotPasswordFormImplCopyWithImpl<
+          _$AuthForgotPasswordFormImpl>(this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() loading,
+    required TResult Function(String message) failure,
+    required TResult Function(StudentEntity student) loginSuccess,
+    required TResult Function() registerSuccess,
+    required TResult Function() verifyOtpSuccess,
+    required TResult Function() forgotPasswordSuccess,
+    required TResult Function() validateOtpSuccess,
+    required TResult Function() resetPasswordSuccess,
+    required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
+  }) {
+    return forgotPasswordForm(email, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? loading,
+    TResult? Function(String message)? failure,
+    TResult? Function(StudentEntity student)? loginSuccess,
+    TResult? Function()? registerSuccess,
+    TResult? Function()? verifyOtpSuccess,
+    TResult? Function()? forgotPasswordSuccess,
+    TResult? Function()? validateOtpSuccess,
+    TResult? Function()? resetPasswordSuccess,
+    TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+  }) {
+    return forgotPasswordForm?.call(email, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? loading,
+    TResult Function(String message)? failure,
+    TResult Function(StudentEntity student)? loginSuccess,
+    TResult Function()? registerSuccess,
+    TResult Function()? verifyOtpSuccess,
+    TResult Function()? forgotPasswordSuccess,
+    TResult Function()? validateOtpSuccess,
+    TResult Function()? resetPasswordSuccess,
+    TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (forgotPasswordForm != null) {
+      return forgotPasswordForm(email, status, message);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AuthInitial value) initial,
+    required TResult Function(_AuthLoading value) loading,
+    required TResult Function(_AuthFailure value) failure,
+    required TResult Function(_AuthLoginSuccess value) loginSuccess,
+    required TResult Function(_AuthRegisterSuccess value) registerSuccess,
+    required TResult Function(_AuthVerifyOtpSuccess value) verifyOtpSuccess,
+    required TResult Function(_AuthForgotPasswordSuccess value)
+        forgotPasswordSuccess,
+    required TResult Function(_AuthValidateOtpSuccess value) validateOtpSuccess,
+    required TResult Function(_AuthResetPasswordSuccess value)
+        resetPasswordSuccess,
+    required TResult Function(_AuthSeasonChangeRequired value)
+        seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
+  }) {
+    return forgotPasswordForm(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AuthInitial value)? initial,
+    TResult? Function(_AuthLoading value)? loading,
+    TResult? Function(_AuthFailure value)? failure,
+    TResult? Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult? Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult? Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult? Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+  }) {
+    return forgotPasswordForm?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AuthInitial value)? initial,
+    TResult Function(_AuthLoading value)? loading,
+    TResult Function(_AuthFailure value)? failure,
+    TResult Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (forgotPasswordForm != null) {
+      return forgotPasswordForm(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AuthForgotPasswordForm implements AuthState {
+  const factory _AuthForgotPasswordForm(
+      {final EmailInput email,
+      final FormzSubmissionStatus status,
+      final String? message}) = _$AuthForgotPasswordFormImpl;
+
+  EmailInput get email;
+  FormzSubmissionStatus get status;
+  String? get message;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$AuthForgotPasswordFormImplCopyWith<_$AuthForgotPasswordFormImpl>
+      get copyWith => throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$AuthPasswordOtpFormImplCopyWith<$Res> {
+  factory _$$AuthPasswordOtpFormImplCopyWith(_$AuthPasswordOtpFormImpl value,
+          $Res Function(_$AuthPasswordOtpFormImpl) then) =
+      __$$AuthPasswordOtpFormImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call(
+      {String email,
+      OtpInput otp,
+      FormzSubmissionStatus status,
+      String? message});
+}
+
+/// @nodoc
+class __$$AuthPasswordOtpFormImplCopyWithImpl<$Res>
+    extends _$AuthStateCopyWithImpl<$Res, _$AuthPasswordOtpFormImpl>
+    implements _$$AuthPasswordOtpFormImplCopyWith<$Res> {
+  __$$AuthPasswordOtpFormImplCopyWithImpl(_$AuthPasswordOtpFormImpl _value,
+      $Res Function(_$AuthPasswordOtpFormImpl) _then)
+      : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? email = null,
+    Object? otp = null,
+    Object? status = null,
+    Object? message = freezed,
+  }) {
+    return _then(_$AuthPasswordOtpFormImpl(
+      email: null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as String,
+      otp: null == otp
+          ? _value.otp
+          : otp // ignore: cast_nullable_to_non_nullable
+              as OtpInput,
+      status: null == status
+          ? _value.status
+          : status // ignore: cast_nullable_to_non_nullable
+              as FormzSubmissionStatus,
+      message: freezed == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AuthPasswordOtpFormImpl implements _AuthPasswordOtpForm {
+  const _$AuthPasswordOtpFormImpl(
+      {required this.email,
+      this.otp = const OtpInput.pure(),
+      this.status = FormzSubmissionStatus.initial,
+      this.message});
+
+  @override
+  final String email;
+  @override
+  @JsonKey()
+  final OtpInput otp;
+  @override
+  @JsonKey()
+  final FormzSubmissionStatus status;
+  @override
+  final String? message;
+
+  @override
+  String toString() {
+    return 'AuthState.passwordOtpForm(email: $email, otp: $otp, status: $status, message: $message)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AuthPasswordOtpFormImpl &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.otp, otp) || other.otp == otp) &&
+            (identical(other.status, status) || other.status == status) &&
+            (identical(other.message, message) || other.message == message));
+  }
+
+  @override
+  int get hashCode => Object.hash(runtimeType, email, otp, status, message);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AuthPasswordOtpFormImplCopyWith<_$AuthPasswordOtpFormImpl> get copyWith =>
+      __$$AuthPasswordOtpFormImplCopyWithImpl<_$AuthPasswordOtpFormImpl>(
+          this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() loading,
+    required TResult Function(String message) failure,
+    required TResult Function(StudentEntity student) loginSuccess,
+    required TResult Function() registerSuccess,
+    required TResult Function() verifyOtpSuccess,
+    required TResult Function() forgotPasswordSuccess,
+    required TResult Function() validateOtpSuccess,
+    required TResult Function() resetPasswordSuccess,
+    required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
+  }) {
+    return passwordOtpForm(email, otp, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? loading,
+    TResult? Function(String message)? failure,
+    TResult? Function(StudentEntity student)? loginSuccess,
+    TResult? Function()? registerSuccess,
+    TResult? Function()? verifyOtpSuccess,
+    TResult? Function()? forgotPasswordSuccess,
+    TResult? Function()? validateOtpSuccess,
+    TResult? Function()? resetPasswordSuccess,
+    TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+  }) {
+    return passwordOtpForm?.call(email, otp, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? loading,
+    TResult Function(String message)? failure,
+    TResult Function(StudentEntity student)? loginSuccess,
+    TResult Function()? registerSuccess,
+    TResult Function()? verifyOtpSuccess,
+    TResult Function()? forgotPasswordSuccess,
+    TResult Function()? validateOtpSuccess,
+    TResult Function()? resetPasswordSuccess,
+    TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (passwordOtpForm != null) {
+      return passwordOtpForm(email, otp, status, message);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AuthInitial value) initial,
+    required TResult Function(_AuthLoading value) loading,
+    required TResult Function(_AuthFailure value) failure,
+    required TResult Function(_AuthLoginSuccess value) loginSuccess,
+    required TResult Function(_AuthRegisterSuccess value) registerSuccess,
+    required TResult Function(_AuthVerifyOtpSuccess value) verifyOtpSuccess,
+    required TResult Function(_AuthForgotPasswordSuccess value)
+        forgotPasswordSuccess,
+    required TResult Function(_AuthValidateOtpSuccess value) validateOtpSuccess,
+    required TResult Function(_AuthResetPasswordSuccess value)
+        resetPasswordSuccess,
+    required TResult Function(_AuthSeasonChangeRequired value)
+        seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
+  }) {
+    return passwordOtpForm(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AuthInitial value)? initial,
+    TResult? Function(_AuthLoading value)? loading,
+    TResult? Function(_AuthFailure value)? failure,
+    TResult? Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult? Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult? Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult? Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+  }) {
+    return passwordOtpForm?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AuthInitial value)? initial,
+    TResult Function(_AuthLoading value)? loading,
+    TResult Function(_AuthFailure value)? failure,
+    TResult Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (passwordOtpForm != null) {
+      return passwordOtpForm(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AuthPasswordOtpForm implements AuthState {
+  const factory _AuthPasswordOtpForm(
+      {required final String email,
+      final OtpInput otp,
+      final FormzSubmissionStatus status,
+      final String? message}) = _$AuthPasswordOtpFormImpl;
+
+  String get email;
+  OtpInput get otp;
+  FormzSubmissionStatus get status;
+  String? get message;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$AuthPasswordOtpFormImplCopyWith<_$AuthPasswordOtpFormImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$AuthResetPasswordFormImplCopyWith<$Res> {
+  factory _$$AuthResetPasswordFormImplCopyWith(
+          _$AuthResetPasswordFormImpl value,
+          $Res Function(_$AuthResetPasswordFormImpl) then) =
+      __$$AuthResetPasswordFormImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call(
+      {String email,
+      String otp,
+      StrongPasswordInput password,
+      ConfirmPasswordInput confirmPassword,
+      FormzSubmissionStatus status,
+      String? message});
+}
+
+/// @nodoc
+class __$$AuthResetPasswordFormImplCopyWithImpl<$Res>
+    extends _$AuthStateCopyWithImpl<$Res, _$AuthResetPasswordFormImpl>
+    implements _$$AuthResetPasswordFormImplCopyWith<$Res> {
+  __$$AuthResetPasswordFormImplCopyWithImpl(_$AuthResetPasswordFormImpl _value,
+      $Res Function(_$AuthResetPasswordFormImpl) _then)
+      : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? email = null,
+    Object? otp = null,
+    Object? password = null,
+    Object? confirmPassword = null,
+    Object? status = null,
+    Object? message = freezed,
+  }) {
+    return _then(_$AuthResetPasswordFormImpl(
+      email: null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as String,
+      otp: null == otp
+          ? _value.otp
+          : otp // ignore: cast_nullable_to_non_nullable
+              as String,
+      password: null == password
+          ? _value.password
+          : password // ignore: cast_nullable_to_non_nullable
+              as StrongPasswordInput,
+      confirmPassword: null == confirmPassword
+          ? _value.confirmPassword
+          : confirmPassword // ignore: cast_nullable_to_non_nullable
+              as ConfirmPasswordInput,
+      status: null == status
+          ? _value.status
+          : status // ignore: cast_nullable_to_non_nullable
+              as FormzSubmissionStatus,
+      message: freezed == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AuthResetPasswordFormImpl implements _AuthResetPasswordForm {
+  const _$AuthResetPasswordFormImpl(
+      {required this.email,
+      required this.otp,
+      this.password = const StrongPasswordInput.pure(),
+      this.confirmPassword = const ConfirmPasswordInput.pure(),
+      this.status = FormzSubmissionStatus.initial,
+      this.message});
+
+  @override
+  final String email;
+  @override
+  final String otp;
+  @override
+  @JsonKey()
+  final StrongPasswordInput password;
+  @override
+  @JsonKey()
+  final ConfirmPasswordInput confirmPassword;
+  @override
+  @JsonKey()
+  final FormzSubmissionStatus status;
+  @override
+  final String? message;
+
+  @override
+  String toString() {
+    return 'AuthState.resetPasswordForm(email: $email, otp: $otp, password: $password, confirmPassword: $confirmPassword, status: $status, message: $message)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AuthResetPasswordFormImpl &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.otp, otp) || other.otp == otp) &&
+            (identical(other.password, password) ||
+                other.password == password) &&
+            (identical(other.confirmPassword, confirmPassword) ||
+                other.confirmPassword == confirmPassword) &&
+            (identical(other.status, status) || other.status == status) &&
+            (identical(other.message, message) || other.message == message));
+  }
+
+  @override
+  int get hashCode => Object.hash(
+      runtimeType, email, otp, password, confirmPassword, status, message);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AuthResetPasswordFormImplCopyWith<_$AuthResetPasswordFormImpl>
+      get copyWith => __$$AuthResetPasswordFormImplCopyWithImpl<
+          _$AuthResetPasswordFormImpl>(this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() loading,
+    required TResult Function(String message) failure,
+    required TResult Function(StudentEntity student) loginSuccess,
+    required TResult Function() registerSuccess,
+    required TResult Function() verifyOtpSuccess,
+    required TResult Function() forgotPasswordSuccess,
+    required TResult Function() validateOtpSuccess,
+    required TResult Function() resetPasswordSuccess,
+    required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
+  }) {
+    return resetPasswordForm(
+        email, otp, password, confirmPassword, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? loading,
+    TResult? Function(String message)? failure,
+    TResult? Function(StudentEntity student)? loginSuccess,
+    TResult? Function()? registerSuccess,
+    TResult? Function()? verifyOtpSuccess,
+    TResult? Function()? forgotPasswordSuccess,
+    TResult? Function()? validateOtpSuccess,
+    TResult? Function()? resetPasswordSuccess,
+    TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+  }) {
+    return resetPasswordForm?.call(
+        email, otp, password, confirmPassword, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? loading,
+    TResult Function(String message)? failure,
+    TResult Function(StudentEntity student)? loginSuccess,
+    TResult Function()? registerSuccess,
+    TResult Function()? verifyOtpSuccess,
+    TResult Function()? forgotPasswordSuccess,
+    TResult Function()? validateOtpSuccess,
+    TResult Function()? resetPasswordSuccess,
+    TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (resetPasswordForm != null) {
+      return resetPasswordForm(
+          email, otp, password, confirmPassword, status, message);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AuthInitial value) initial,
+    required TResult Function(_AuthLoading value) loading,
+    required TResult Function(_AuthFailure value) failure,
+    required TResult Function(_AuthLoginSuccess value) loginSuccess,
+    required TResult Function(_AuthRegisterSuccess value) registerSuccess,
+    required TResult Function(_AuthVerifyOtpSuccess value) verifyOtpSuccess,
+    required TResult Function(_AuthForgotPasswordSuccess value)
+        forgotPasswordSuccess,
+    required TResult Function(_AuthValidateOtpSuccess value) validateOtpSuccess,
+    required TResult Function(_AuthResetPasswordSuccess value)
+        resetPasswordSuccess,
+    required TResult Function(_AuthSeasonChangeRequired value)
+        seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
+  }) {
+    return resetPasswordForm(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AuthInitial value)? initial,
+    TResult? Function(_AuthLoading value)? loading,
+    TResult? Function(_AuthFailure value)? failure,
+    TResult? Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult? Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult? Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult? Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+  }) {
+    return resetPasswordForm?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AuthInitial value)? initial,
+    TResult Function(_AuthLoading value)? loading,
+    TResult Function(_AuthFailure value)? failure,
+    TResult Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (resetPasswordForm != null) {
+      return resetPasswordForm(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AuthResetPasswordForm implements AuthState {
+  const factory _AuthResetPasswordForm(
+      {required final String email,
+      required final String otp,
+      final StrongPasswordInput password,
+      final ConfirmPasswordInput confirmPassword,
+      final FormzSubmissionStatus status,
+      final String? message}) = _$AuthResetPasswordFormImpl;
+
+  String get email;
+  String get otp;
+  StrongPasswordInput get password;
+  ConfirmPasswordInput get confirmPassword;
+  FormzSubmissionStatus get status;
+  String? get message;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$AuthResetPasswordFormImplCopyWith<_$AuthResetPasswordFormImpl>
+      get copyWith => throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$AuthVerifyOtpFormImplCopyWith<$Res> {
+  factory _$$AuthVerifyOtpFormImplCopyWith(_$AuthVerifyOtpFormImpl value,
+          $Res Function(_$AuthVerifyOtpFormImpl) then) =
+      __$$AuthVerifyOtpFormImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call(
+      {String email,
+      OtpInput otp,
+      FormzSubmissionStatus status,
+      String? message});
+}
+
+/// @nodoc
+class __$$AuthVerifyOtpFormImplCopyWithImpl<$Res>
+    extends _$AuthStateCopyWithImpl<$Res, _$AuthVerifyOtpFormImpl>
+    implements _$$AuthVerifyOtpFormImplCopyWith<$Res> {
+  __$$AuthVerifyOtpFormImplCopyWithImpl(_$AuthVerifyOtpFormImpl _value,
+      $Res Function(_$AuthVerifyOtpFormImpl) _then)
+      : super(_value, _then);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? email = null,
+    Object? otp = null,
+    Object? status = null,
+    Object? message = freezed,
+  }) {
+    return _then(_$AuthVerifyOtpFormImpl(
+      email: null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as String,
+      otp: null == otp
+          ? _value.otp
+          : otp // ignore: cast_nullable_to_non_nullable
+              as OtpInput,
+      status: null == status
+          ? _value.status
+          : status // ignore: cast_nullable_to_non_nullable
+              as FormzSubmissionStatus,
+      message: freezed == message
+          ? _value.message
+          : message // ignore: cast_nullable_to_non_nullable
+              as String?,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AuthVerifyOtpFormImpl implements _AuthVerifyOtpForm {
+  const _$AuthVerifyOtpFormImpl(
+      {required this.email,
+      this.otp = const OtpInput.pure(),
+      this.status = FormzSubmissionStatus.initial,
+      this.message});
+
+  @override
+  final String email;
+  @override
+  @JsonKey()
+  final OtpInput otp;
+  @override
+  @JsonKey()
+  final FormzSubmissionStatus status;
+  @override
+  final String? message;
+
+  @override
+  String toString() {
+    return 'AuthState.verifyOtpForm(email: $email, otp: $otp, status: $status, message: $message)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AuthVerifyOtpFormImpl &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.otp, otp) || other.otp == otp) &&
+            (identical(other.status, status) || other.status == status) &&
+            (identical(other.message, message) || other.message == message));
+  }
+
+  @override
+  int get hashCode => Object.hash(runtimeType, email, otp, status, message);
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AuthVerifyOtpFormImplCopyWith<_$AuthVerifyOtpFormImpl> get copyWith =>
+      __$$AuthVerifyOtpFormImplCopyWithImpl<_$AuthVerifyOtpFormImpl>(
+          this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() loading,
+    required TResult Function(String message) failure,
+    required TResult Function(StudentEntity student) loginSuccess,
+    required TResult Function() registerSuccess,
+    required TResult Function() verifyOtpSuccess,
+    required TResult Function() forgotPasswordSuccess,
+    required TResult Function() validateOtpSuccess,
+    required TResult Function() resetPasswordSuccess,
+    required TResult Function() seasonChangeRequired,
+    required TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)
+        loginForm,
+    required TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        signupForm,
+    required TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)
+        forgotPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        passwordOtpForm,
+    required TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)
+        resetPasswordForm,
+    required TResult Function(String email, OtpInput otp,
+            FormzSubmissionStatus status, String? message)
+        verifyOtpForm,
+  }) {
+    return verifyOtpForm(email, otp, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? loading,
+    TResult? Function(String message)? failure,
+    TResult? Function(StudentEntity student)? loginSuccess,
+    TResult? Function()? registerSuccess,
+    TResult? Function()? verifyOtpSuccess,
+    TResult? Function()? forgotPasswordSuccess,
+    TResult? Function()? validateOtpSuccess,
+    TResult? Function()? resetPasswordSuccess,
+    TResult? Function()? seasonChangeRequired,
+    TResult? Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult? Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult? Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult? Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult? Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+  }) {
+    return verifyOtpForm?.call(email, otp, status, message);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? loading,
+    TResult Function(String message)? failure,
+    TResult Function(StudentEntity student)? loginSuccess,
+    TResult Function()? registerSuccess,
+    TResult Function()? verifyOtpSuccess,
+    TResult Function()? forgotPasswordSuccess,
+    TResult Function()? validateOtpSuccess,
+    TResult Function()? resetPasswordSuccess,
+    TResult Function()? seasonChangeRequired,
+    TResult Function(EmailInput email, PasswordInput password,
+            FormzSubmissionStatus status, String? message)?
+        loginForm,
+    TResult Function(
+            FullNameInput fullName,
+            EmailInput email,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        signupForm,
+    TResult Function(
+            EmailInput email, FormzSubmissionStatus status, String? message)?
+        forgotPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        passwordOtpForm,
+    TResult Function(
+            String email,
+            String otp,
+            StrongPasswordInput password,
+            ConfirmPasswordInput confirmPassword,
+            FormzSubmissionStatus status,
+            String? message)?
+        resetPasswordForm,
+    TResult Function(String email, OtpInput otp, FormzSubmissionStatus status,
+            String? message)?
+        verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (verifyOtpForm != null) {
+      return verifyOtpForm(email, otp, status, message);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AuthInitial value) initial,
+    required TResult Function(_AuthLoading value) loading,
+    required TResult Function(_AuthFailure value) failure,
+    required TResult Function(_AuthLoginSuccess value) loginSuccess,
+    required TResult Function(_AuthRegisterSuccess value) registerSuccess,
+    required TResult Function(_AuthVerifyOtpSuccess value) verifyOtpSuccess,
+    required TResult Function(_AuthForgotPasswordSuccess value)
+        forgotPasswordSuccess,
+    required TResult Function(_AuthValidateOtpSuccess value) validateOtpSuccess,
+    required TResult Function(_AuthResetPasswordSuccess value)
+        resetPasswordSuccess,
+    required TResult Function(_AuthSeasonChangeRequired value)
+        seasonChangeRequired,
+    required TResult Function(_AuthLoginForm value) loginForm,
+    required TResult Function(_AuthSignupForm value) signupForm,
+    required TResult Function(_AuthForgotPasswordForm value) forgotPasswordForm,
+    required TResult Function(_AuthPasswordOtpForm value) passwordOtpForm,
+    required TResult Function(_AuthResetPasswordForm value) resetPasswordForm,
+    required TResult Function(_AuthVerifyOtpForm value) verifyOtpForm,
+  }) {
+    return verifyOtpForm(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AuthInitial value)? initial,
+    TResult? Function(_AuthLoading value)? loading,
+    TResult? Function(_AuthFailure value)? failure,
+    TResult? Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult? Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult? Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult? Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult? Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult? Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult? Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult? Function(_AuthLoginForm value)? loginForm,
+    TResult? Function(_AuthSignupForm value)? signupForm,
+    TResult? Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult? Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult? Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult? Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+  }) {
+    return verifyOtpForm?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AuthInitial value)? initial,
+    TResult Function(_AuthLoading value)? loading,
+    TResult Function(_AuthFailure value)? failure,
+    TResult Function(_AuthLoginSuccess value)? loginSuccess,
+    TResult Function(_AuthRegisterSuccess value)? registerSuccess,
+    TResult Function(_AuthVerifyOtpSuccess value)? verifyOtpSuccess,
+    TResult Function(_AuthForgotPasswordSuccess value)? forgotPasswordSuccess,
+    TResult Function(_AuthValidateOtpSuccess value)? validateOtpSuccess,
+    TResult Function(_AuthResetPasswordSuccess value)? resetPasswordSuccess,
+    TResult Function(_AuthSeasonChangeRequired value)? seasonChangeRequired,
+    TResult Function(_AuthLoginForm value)? loginForm,
+    TResult Function(_AuthSignupForm value)? signupForm,
+    TResult Function(_AuthForgotPasswordForm value)? forgotPasswordForm,
+    TResult Function(_AuthPasswordOtpForm value)? passwordOtpForm,
+    TResult Function(_AuthResetPasswordForm value)? resetPasswordForm,
+    TResult Function(_AuthVerifyOtpForm value)? verifyOtpForm,
+    required TResult orElse(),
+  }) {
+    if (verifyOtpForm != null) {
+      return verifyOtpForm(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AuthVerifyOtpForm implements AuthState {
+  const factory _AuthVerifyOtpForm(
+      {required final String email,
+      final OtpInput otp,
+      final FormzSubmissionStatus status,
+      final String? message}) = _$AuthVerifyOtpFormImpl;
+
+  String get email;
+  OtpInput get otp;
+  FormzSubmissionStatus get status;
+  String? get message;
+
+  /// Create a copy of AuthState
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$AuthVerifyOtpFormImplCopyWith<_$AuthVerifyOtpFormImpl> get copyWith =>
+      throw _privateConstructorUsedError;
 }

@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:formz/formz.dart';
 
 import 'package:uot_transport/core/app_colors.dart';
 import 'package:uot_transport/core/core_widgets/back_header.dart';
 import 'package:uot_transport/core/locator.dart';
 import 'package:uot_transport/features/auth_feature/presentation/cubit/auth_cubit.dart';
 import 'package:uot_transport/features/auth_feature/presentation/cubit/auth_state.dart';
+import 'package:uot_transport/features/auth_feature/presentation/form_inputs/email_input.dart';
 import 'password_otp_screen.dart' as password_otp;
 import 'package:uot_transport/core/widgets/app_button.dart';
 import 'package:uot_transport/core/widgets/app_input.dart';
@@ -25,6 +27,14 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
   void dispose() {
     emailController.dispose();
     super.dispose();
+  }
+
+  String? _emailErrorText(EmailInput email) {
+    return switch (email.displayError) {
+      EmailValidationError.empty => 'الرجاء إدخال بريدك الإلكتروني',
+      EmailValidationError.invalid => 'يرجى إدخال بريد إلكتروني صحيح',
+      _ => null,
+    };
   }
 
   @override
@@ -53,10 +63,24 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                   SnackBar(content: Text(message)),
                 );
               },
+              forgotPasswordForm: (email, status, message) {
+                if (message != null && message.isNotEmpty) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(content: Text(message)),
+                  );
+                }
+              },
             );
           },
           builder: (context, state) {
-            final isLoading = state.maybeWhen(loading: () => true, orElse: () => false);
+            final (EmailInput email, bool isLoading) = state.maybeWhen(
+              forgotPasswordForm: (email, status, message) => (
+                email,
+                status == FormzSubmissionStatus.inProgress,
+              ),
+              orElse: () => (const EmailInput.pure(), false),
+            );
+
             return SingleChildScrollView(
               child: Padding(
                 padding: const EdgeInsets.all(16),
@@ -86,7 +110,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                     ),
                     SizedBox(height: screenHeight * 0.06),
                     const AppText(
-                      lbl: 'ادخل بريدك الإلكتروني',
+                      lbl: 'ادخل بريدك الالكتروني',
                       style: TextStyle(
                         color: AppColors.textColor,
                         fontSize: 14,
@@ -99,31 +123,13 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                       controller: emailController,
                       hintText: 'البريد الالكتروني',
                       textAlign: TextAlign.right,
+                      onChanged: (v) => context.read<AuthCubit>().forgotPasswordEmailChanged(v),
+                      decoration: InputDecoration(errorText: _emailErrorText(email)),
                     ),
                     SizedBox(height: screenHeight * 0.04),
                     AppButton(
                       lbl: ' إعادة تعيين كلمة المرور',
-                      onPressed: isLoading
-                          ? null
-                          : () {
-                              final email = emailController.text.trim();
-                              final emailRegExp = RegExp(r'^[\w\.-]+@[\w\.-]+\.\w+$');
-
-                              if (email.isEmpty) {
-                                ScaffoldMessenger.of(context).showSnackBar(
-                                  const SnackBar(content: Text('الرجاء إدخال بريدك الإلكتروني')),
-                                );
-                                return;
-                              }
-                              if (!emailRegExp.hasMatch(email)) {
-                                ScaffoldMessenger.of(context).showSnackBar(
-                                  const SnackBar(content: Text('يرجى إدخال بريد إلكتروني صحيح')),
-                                );
-                                return;
-                              }
-
-                              context.read<AuthCubit>().forgotPassword(email);
-                            },
+                      onPressed: isLoading ? null : () => context.read<AuthCubit>().submitForgotPassword(),
                     ),
                   ],
                 ),
