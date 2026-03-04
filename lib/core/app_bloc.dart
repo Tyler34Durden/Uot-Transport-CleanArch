@@ -1,12 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// App-level, feature-agnostic state.
-///
-/// Use this as the single source of truth for:
-/// - whether the user is authenticated
-/// - current token/user id
-/// - clearing session on logout
 sealed class AppState {
   const AppState();
 }

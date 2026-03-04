@@ -13,7 +13,7 @@ class NetworkConfig {
     );
   }
 
-  /// Build a full URL for an API path (avoids double slashes).
+  /// Build a full URL for an API path
   static String endpoint(String path) {
     if (path.isEmpty) return baseUrl;
     return Uri.parse(baseUrl).resolve(path).toString();
