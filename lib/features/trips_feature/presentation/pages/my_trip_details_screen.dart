@@ -86,8 +86,8 @@ class _MyTripDetailsScreenState extends State<MyTripDetailsScreen> {
           return BlocConsumer<TripsCubit, TripsState>(
             listener: (context, state) {
                state.whenOrNull(
-                ticketActionFailure: (message) {
-                  _showErrorDialog(context, message);
+                ticketActionFailure: (failure) {
+                  _showErrorDialog(context, failure.message);
                 },
               );
             },
@@ -104,10 +104,10 @@ class _MyTripDetailsScreenState extends State<MyTripDetailsScreen> {
               }
 
               return state.maybeWhen(
-                detailsFailure: (message) {
+                detailsFailure: (failure) {
                   return Scaffold(
                     appBar: const BackHeader(),
-                    body: Center(child: Text('Error: $message')),
+                    body: Center(child: Text('Error: ${failure.message}')),
                   );
                 },
                 detailsLoaded: (details) {

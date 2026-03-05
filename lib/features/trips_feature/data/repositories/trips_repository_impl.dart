@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
-import 'package:dio/dio.dart';
 
 import 'package:uot_transport/core/error/failures.dart';
+import 'package:uot_transport/core/error/error_mapper.dart';
 import 'package:uot_transport/core/utilities.dart';
 
 import '../../domain/entities/ticket_request.dart';
@@ -137,27 +137,5 @@ class TripsRepositoryImpl implements TripsRepository {
     }
   }
 
-  Failure _handleError(dynamic e) {
-    if (e is Map && e['message'] != null) {
-      return ApiFailure(
-        message: e['message'].toString(),
-        statusCode: (e['statusCode'] as int?) ?? 500,
-      );
-    }
-    if (e is DioException) {
-      final errorData = e.response?.data;
-      if (errorData is Map && errorData['message'] != null) {
-        return ApiFailure(
-          message: errorData['message'].toString(),
-          statusCode: e.response?.statusCode ?? 500,
-        );
-      }
-      return ApiFailure(
-        message: e.message ?? 'Unknown error',
-        statusCode: e.response?.statusCode ?? 500,
-      );
-    }
-    return ApiFailure(message: e.toString(), statusCode: 500);
-  }
+  Failure _handleError(dynamic e) => ErrorMapper.toFailure(e);
 }
-

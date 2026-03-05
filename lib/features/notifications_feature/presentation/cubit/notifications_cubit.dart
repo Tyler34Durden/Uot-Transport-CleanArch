@@ -1,6 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'package:uot_transport/features/notifications_feature/domain/entities/notification_entity.dart';
 import 'package:uot_transport/features/notifications_feature/domain/usecases/get_notifications_usecase.dart';
 import 'package:uot_transport/features/notifications_feature/domain/usecases/mark_all_notifications_read_usecase.dart';
 import 'package:uot_transport/features/notifications_feature/domain/usecases/mark_notification_read_usecase.dart';

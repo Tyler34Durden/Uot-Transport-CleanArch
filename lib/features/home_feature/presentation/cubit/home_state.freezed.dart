@@ -32,7 +32,7 @@ mixin _$HomeState {
             List<HomeTripEntity> todayTrips)
         loaded,
     required TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -56,7 +56,7 @@ mixin _$HomeState {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult? Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -80,7 +80,7 @@ mixin _$HomeState {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -191,7 +191,7 @@ class _$InitialImpl implements _Initial {
             List<HomeTripEntity> todayTrips)
         loaded,
     required TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -218,7 +218,7 @@ class _$InitialImpl implements _Initial {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult? Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -245,7 +245,7 @@ class _$InitialImpl implements _Initial {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -453,7 +453,7 @@ class _$LoadingImpl implements _Loading {
             List<HomeTripEntity> todayTrips)
         loaded,
     required TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -480,7 +480,7 @@ class _$LoadingImpl implements _Loading {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult? Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -507,7 +507,7 @@ class _$LoadingImpl implements _Loading {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -726,7 +726,7 @@ class _$LoadedImpl implements _Loaded {
             List<HomeTripEntity> todayTrips)
         loaded,
     required TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -753,7 +753,7 @@ class _$LoadedImpl implements _Loaded {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult? Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -780,7 +780,7 @@ class _$LoadedImpl implements _Loaded {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -858,7 +858,7 @@ abstract class _$$FailureImplCopyWith<$Res> {
       __$$FailureImplCopyWithImpl<$Res>;
   @useResult
   $Res call(
-      {String message,
+      {Failure failure,
       List<AdvertisingEntity> advertisings,
       List<StationEntity> stations,
       List<HomeTripEntity> myTrips,
@@ -878,17 +878,17 @@ class __$$FailureImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? message = null,
+    Object? failure = null,
     Object? advertisings = null,
     Object? stations = null,
     Object? myTrips = null,
     Object? todayTrips = null,
   }) {
     return _then(_$FailureImpl(
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
+      failure: null == failure
+          ? _value.failure
+          : failure // ignore: cast_nullable_to_non_nullable
+              as Failure,
       advertisings: null == advertisings
           ? _value._advertisings
           : advertisings // ignore: cast_nullable_to_non_nullable
@@ -913,7 +913,7 @@ class __$$FailureImplCopyWithImpl<$Res>
 
 class _$FailureImpl implements _Failure {
   const _$FailureImpl(
-      {required this.message,
+      {required this.failure,
       final List<AdvertisingEntity> advertisings = const <AdvertisingEntity>[],
       final List<StationEntity> stations = const <StationEntity>[],
       final List<HomeTripEntity> myTrips = const <HomeTripEntity>[],
@@ -924,7 +924,7 @@ class _$FailureImpl implements _Failure {
         _todayTrips = todayTrips;
 
   @override
-  final String message;
+  final Failure failure;
   final List<AdvertisingEntity> _advertisings;
   @override
   @JsonKey()
@@ -963,7 +963,7 @@ class _$FailureImpl implements _Failure {
 
   @override
   String toString() {
-    return 'HomeState.failure(message: $message, advertisings: $advertisings, stations: $stations, myTrips: $myTrips, todayTrips: $todayTrips)';
+    return 'HomeState.failure(failure: $failure, advertisings: $advertisings, stations: $stations, myTrips: $myTrips, todayTrips: $todayTrips)';
   }
 
   @override
@@ -971,7 +971,7 @@ class _$FailureImpl implements _Failure {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$FailureImpl &&
-            (identical(other.message, message) || other.message == message) &&
+            (identical(other.failure, failure) || other.failure == failure) &&
             const DeepCollectionEquality()
                 .equals(other._advertisings, _advertisings) &&
             const DeepCollectionEquality().equals(other._stations, _stations) &&
@@ -983,7 +983,7 @@ class _$FailureImpl implements _Failure {
   @override
   int get hashCode => Object.hash(
       runtimeType,
-      message,
+      failure,
       const DeepCollectionEquality().hash(_advertisings),
       const DeepCollectionEquality().hash(_stations),
       const DeepCollectionEquality().hash(_myTrips),
@@ -1014,14 +1014,14 @@ class _$FailureImpl implements _Failure {
             List<HomeTripEntity> todayTrips)
         loaded,
     required TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
             List<HomeTripEntity> todayTrips)
         failure,
   }) {
-    return failure(message, advertisings, stations, myTrips, todayTrips);
+    return failure(this.failure, advertisings, stations, myTrips, todayTrips);
   }
 
   @override
@@ -1041,14 +1041,15 @@ class _$FailureImpl implements _Failure {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult? Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
             List<HomeTripEntity> todayTrips)?
         failure,
   }) {
-    return failure?.call(message, advertisings, stations, myTrips, todayTrips);
+    return failure?.call(
+        this.failure, advertisings, stations, myTrips, todayTrips);
   }
 
   @override
@@ -1068,7 +1069,7 @@ class _$FailureImpl implements _Failure {
             List<HomeTripEntity> todayTrips)?
         loaded,
     TResult Function(
-            String message,
+            Failure failure,
             List<AdvertisingEntity> advertisings,
             List<StationEntity> stations,
             List<HomeTripEntity> myTrips,
@@ -1077,7 +1078,7 @@ class _$FailureImpl implements _Failure {
     required TResult orElse(),
   }) {
     if (failure != null) {
-      return failure(message, advertisings, stations, myTrips, todayTrips);
+      return failure(this.failure, advertisings, stations, myTrips, todayTrips);
     }
     return orElse();
   }
@@ -1122,13 +1123,13 @@ class _$FailureImpl implements _Failure {
 
 abstract class _Failure implements HomeState {
   const factory _Failure(
-      {required final String message,
+      {required final Failure failure,
       final List<AdvertisingEntity> advertisings,
       final List<StationEntity> stations,
       final List<HomeTripEntity> myTrips,
       final List<HomeTripEntity> todayTrips}) = _$FailureImpl;
 
-  String get message;
+  Failure get failure;
   List<AdvertisingEntity> get advertisings;
   List<StationEntity> get stations;
   List<HomeTripEntity> get myTrips;

@@ -61,7 +61,7 @@ class TripsCubit extends Cubit<TripsState> {
     );
 
     result.fold(
-      (failure) => emit(TripsState.tripsFailure(message: failure.message)),
+      (failure) => emit(TripsState.tripsFailure(failure: failure)),
       (newTrips) {
         if (newTrips.length < _pageSize) _hasMore = false;
         trips.addAll(newTrips);
@@ -81,7 +81,7 @@ class TripsCubit extends Cubit<TripsState> {
     emit(const TripsState.routesLoading());
     final result = await _getTripRoutes(tripId: tripId, token: token);
     result.fold(
-      (failure) => emit(TripsState.routesFailure(message: failure.message)),
+      (failure) => emit(TripsState.routesFailure(failure: failure)),
       (routes) => emit(TripsState.routesLoaded(routes: routes)),
     );
   }
@@ -90,7 +90,7 @@ class TripsCubit extends Cubit<TripsState> {
     emit(const TripsState.ticketActionLoading());
     final result = await _createTicket(request: request, token: token);
     result.fold(
-      (failure) => emit(TripsState.ticketActionFailure(message: failure.message)),
+      (failure) => emit(TripsState.ticketActionFailure(failure: failure)),
       (_) => emit(const TripsState.ticketActionSuccess(message: 'Ticket created successfully')),
     );
   }
@@ -99,7 +99,7 @@ class TripsCubit extends Cubit<TripsState> {
     emit(const TripsState.ticketActionLoading());
     final result = await _cancelTicket(tripId: tripId, token: token);
     result.fold(
-      (failure) => emit(TripsState.ticketActionFailure(message: failure.message)),
+      (failure) => emit(TripsState.ticketActionFailure(failure: failure)),
       (_) => emit(const TripsState.ticketActionSuccess(message: 'Ticket cancelled successfully')),
     );
   }
@@ -108,7 +108,7 @@ class TripsCubit extends Cubit<TripsState> {
     emit(const TripsState.ticketActionLoading());
     final result = await _updateTicketState(tripRouteId: tripRouteId, token: token);
     result.fold(
-      (failure) => emit(TripsState.ticketActionFailure(message: failure.message)),
+      (failure) => emit(TripsState.ticketActionFailure(failure: failure)),
       (_) => emit(const TripsState.ticketActionSuccess(message: 'Ticket state updated successfully')),
     );
   }
@@ -117,7 +117,7 @@ class TripsCubit extends Cubit<TripsState> {
     emit(const TripsState.detailsLoading());
     final result = await _getTripDetails(tripId: tripId, token: token);
     result.fold(
-      (failure) => emit(TripsState.detailsFailure(message: failure.message)),
+      (failure) => emit(TripsState.detailsFailure(failure: failure)),
       (details) => emit(TripsState.detailsLoaded(details: details)),
     );
   }

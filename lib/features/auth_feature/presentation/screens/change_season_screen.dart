@@ -44,9 +44,9 @@ class ChangeSeasonScreen extends StatelessWidget {
                 ),
               );
             },
-            failure: (message) {
+            failure: (failure) {
               ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(content: Text(message)),
+                SnackBar(content: Text(failure.message)),
               );
             },
           );

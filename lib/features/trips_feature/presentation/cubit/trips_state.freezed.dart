@@ -22,16 +22,16 @@ mixin _$TripsState {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -40,16 +40,16 @@ mixin _$TripsState {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -58,16 +58,16 @@ mixin _$TripsState {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) =>
       throw _privateConstructorUsedError;
@@ -191,16 +191,16 @@ class _$InitialImpl implements _Initial {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return initial();
   }
@@ -212,16 +212,16 @@ class _$InitialImpl implements _Initial {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return initial?.call();
   }
@@ -233,16 +233,16 @@ class _$InitialImpl implements _Initial {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (initial != null) {
@@ -394,16 +394,16 @@ class _$TripsLoadingImpl implements _TripsLoading {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return tripsLoading(isLoadMore);
   }
@@ -415,16 +415,16 @@ class _$TripsLoadingImpl implements _TripsLoading {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return tripsLoading?.call(isLoadMore);
   }
@@ -436,16 +436,16 @@ class _$TripsLoadingImpl implements _TripsLoading {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (tripsLoading != null) {
@@ -630,16 +630,16 @@ class _$TripsLoadedImpl implements _TripsLoaded {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return tripsLoaded(trips, hasMore, page);
   }
@@ -651,16 +651,16 @@ class _$TripsLoadedImpl implements _TripsLoaded {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return tripsLoaded?.call(trips, hasMore, page);
   }
@@ -672,16 +672,16 @@ class _$TripsLoadedImpl implements _TripsLoaded {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (tripsLoaded != null) {
@@ -778,7 +778,7 @@ abstract class _$$TripsFailureImplCopyWith<$Res> {
           _$TripsFailureImpl value, $Res Function(_$TripsFailureImpl) then) =
       __$$TripsFailureImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({String message});
+  $Res call({Failure failure});
 }
 
 /// @nodoc
@@ -794,13 +794,13 @@ class __$$TripsFailureImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? message = null,
+    Object? failure = null,
   }) {
     return _then(_$TripsFailureImpl(
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
+      failure: null == failure
+          ? _value.failure
+          : failure // ignore: cast_nullable_to_non_nullable
+              as Failure,
     ));
   }
 }
@@ -808,14 +808,14 @@ class __$$TripsFailureImplCopyWithImpl<$Res>
 /// @nodoc
 
 class _$TripsFailureImpl implements _TripsFailure {
-  const _$TripsFailureImpl({required this.message});
+  const _$TripsFailureImpl({required this.failure});
 
   @override
-  final String message;
+  final Failure failure;
 
   @override
   String toString() {
-    return 'TripsState.tripsFailure(message: $message)';
+    return 'TripsState.tripsFailure(failure: $failure)';
   }
 
   @override
@@ -823,11 +823,11 @@ class _$TripsFailureImpl implements _TripsFailure {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$TripsFailureImpl &&
-            (identical(other.message, message) || other.message == message));
+            (identical(other.failure, failure) || other.failure == failure));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, message);
+  int get hashCode => Object.hash(runtimeType, failure);
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -844,18 +844,18 @@ class _$TripsFailureImpl implements _TripsFailure {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
-    return tripsFailure(message);
+    return tripsFailure(failure);
   }
 
   @override
@@ -865,18 +865,18 @@ class _$TripsFailureImpl implements _TripsFailure {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
-    return tripsFailure?.call(message);
+    return tripsFailure?.call(failure);
   }
 
   @override
@@ -886,20 +886,20 @@ class _$TripsFailureImpl implements _TripsFailure {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (tripsFailure != null) {
-      return tripsFailure(message);
+      return tripsFailure(failure);
     }
     return orElse();
   }
@@ -970,10 +970,10 @@ class _$TripsFailureImpl implements _TripsFailure {
 }
 
 abstract class _TripsFailure implements TripsState {
-  const factory _TripsFailure({required final String message}) =
+  const factory _TripsFailure({required final Failure failure}) =
       _$TripsFailureImpl;
 
-  String get message;
+  Failure get failure;
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -1027,16 +1027,16 @@ class _$RoutesLoadingImpl implements _RoutesLoading {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return routesLoading();
   }
@@ -1048,16 +1048,16 @@ class _$RoutesLoadingImpl implements _RoutesLoading {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return routesLoading?.call();
   }
@@ -1069,16 +1069,16 @@ class _$RoutesLoadingImpl implements _RoutesLoading {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (routesLoading != null) {
@@ -1235,16 +1235,16 @@ class _$RoutesLoadedImpl implements _RoutesLoaded {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return routesLoaded(routes);
   }
@@ -1256,16 +1256,16 @@ class _$RoutesLoadedImpl implements _RoutesLoaded {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return routesLoaded?.call(routes);
   }
@@ -1277,16 +1277,16 @@ class _$RoutesLoadedImpl implements _RoutesLoaded {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (routesLoaded != null) {
@@ -1379,7 +1379,7 @@ abstract class _$$RoutesFailureImplCopyWith<$Res> {
           _$RoutesFailureImpl value, $Res Function(_$RoutesFailureImpl) then) =
       __$$RoutesFailureImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({String message});
+  $Res call({Failure failure});
 }
 
 /// @nodoc
@@ -1395,13 +1395,13 @@ class __$$RoutesFailureImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? message = null,
+    Object? failure = null,
   }) {
     return _then(_$RoutesFailureImpl(
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
+      failure: null == failure
+          ? _value.failure
+          : failure // ignore: cast_nullable_to_non_nullable
+              as Failure,
     ));
   }
 }
@@ -1409,14 +1409,14 @@ class __$$RoutesFailureImplCopyWithImpl<$Res>
 /// @nodoc
 
 class _$RoutesFailureImpl implements _RoutesFailure {
-  const _$RoutesFailureImpl({required this.message});
+  const _$RoutesFailureImpl({required this.failure});
 
   @override
-  final String message;
+  final Failure failure;
 
   @override
   String toString() {
-    return 'TripsState.routesFailure(message: $message)';
+    return 'TripsState.routesFailure(failure: $failure)';
   }
 
   @override
@@ -1424,11 +1424,11 @@ class _$RoutesFailureImpl implements _RoutesFailure {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$RoutesFailureImpl &&
-            (identical(other.message, message) || other.message == message));
+            (identical(other.failure, failure) || other.failure == failure));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, message);
+  int get hashCode => Object.hash(runtimeType, failure);
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -1445,18 +1445,18 @@ class _$RoutesFailureImpl implements _RoutesFailure {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
-    return routesFailure(message);
+    return routesFailure(failure);
   }
 
   @override
@@ -1466,18 +1466,18 @@ class _$RoutesFailureImpl implements _RoutesFailure {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
-    return routesFailure?.call(message);
+    return routesFailure?.call(failure);
   }
 
   @override
@@ -1487,20 +1487,20 @@ class _$RoutesFailureImpl implements _RoutesFailure {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (routesFailure != null) {
-      return routesFailure(message);
+      return routesFailure(failure);
     }
     return orElse();
   }
@@ -1571,10 +1571,10 @@ class _$RoutesFailureImpl implements _RoutesFailure {
 }
 
 abstract class _RoutesFailure implements TripsState {
-  const factory _RoutesFailure({required final String message}) =
+  const factory _RoutesFailure({required final Failure failure}) =
       _$RoutesFailureImpl;
 
-  String get message;
+  Failure get failure;
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -1629,16 +1629,16 @@ class _$TicketActionLoadingImpl implements _TicketActionLoading {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return ticketActionLoading();
   }
@@ -1650,16 +1650,16 @@ class _$TicketActionLoadingImpl implements _TicketActionLoading {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return ticketActionLoading?.call();
   }
@@ -1671,16 +1671,16 @@ class _$TicketActionLoadingImpl implements _TicketActionLoading {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (ticketActionLoading != null) {
@@ -1831,16 +1831,16 @@ class _$TicketActionSuccessImpl implements _TicketActionSuccess {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return ticketActionSuccess(message);
   }
@@ -1852,16 +1852,16 @@ class _$TicketActionSuccessImpl implements _TicketActionSuccess {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return ticketActionSuccess?.call(message);
   }
@@ -1873,16 +1873,16 @@ class _$TicketActionSuccessImpl implements _TicketActionSuccess {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (ticketActionSuccess != null) {
@@ -1975,7 +1975,7 @@ abstract class _$$TicketActionFailureImplCopyWith<$Res> {
           $Res Function(_$TicketActionFailureImpl) then) =
       __$$TicketActionFailureImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({String message});
+  $Res call({Failure failure});
 }
 
 /// @nodoc
@@ -1991,13 +1991,13 @@ class __$$TicketActionFailureImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? message = null,
+    Object? failure = null,
   }) {
     return _then(_$TicketActionFailureImpl(
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
+      failure: null == failure
+          ? _value.failure
+          : failure // ignore: cast_nullable_to_non_nullable
+              as Failure,
     ));
   }
 }
@@ -2005,14 +2005,14 @@ class __$$TicketActionFailureImplCopyWithImpl<$Res>
 /// @nodoc
 
 class _$TicketActionFailureImpl implements _TicketActionFailure {
-  const _$TicketActionFailureImpl({required this.message});
+  const _$TicketActionFailureImpl({required this.failure});
 
   @override
-  final String message;
+  final Failure failure;
 
   @override
   String toString() {
-    return 'TripsState.ticketActionFailure(message: $message)';
+    return 'TripsState.ticketActionFailure(failure: $failure)';
   }
 
   @override
@@ -2020,11 +2020,11 @@ class _$TicketActionFailureImpl implements _TicketActionFailure {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$TicketActionFailureImpl &&
-            (identical(other.message, message) || other.message == message));
+            (identical(other.failure, failure) || other.failure == failure));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, message);
+  int get hashCode => Object.hash(runtimeType, failure);
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -2042,18 +2042,18 @@ class _$TicketActionFailureImpl implements _TicketActionFailure {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
-    return ticketActionFailure(message);
+    return ticketActionFailure(failure);
   }
 
   @override
@@ -2063,18 +2063,18 @@ class _$TicketActionFailureImpl implements _TicketActionFailure {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
-    return ticketActionFailure?.call(message);
+    return ticketActionFailure?.call(failure);
   }
 
   @override
@@ -2084,20 +2084,20 @@ class _$TicketActionFailureImpl implements _TicketActionFailure {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (ticketActionFailure != null) {
-      return ticketActionFailure(message);
+      return ticketActionFailure(failure);
     }
     return orElse();
   }
@@ -2168,10 +2168,10 @@ class _$TicketActionFailureImpl implements _TicketActionFailure {
 }
 
 abstract class _TicketActionFailure implements TripsState {
-  const factory _TicketActionFailure({required final String message}) =
+  const factory _TicketActionFailure({required final Failure failure}) =
       _$TicketActionFailureImpl;
 
-  String get message;
+  Failure get failure;
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -2225,16 +2225,16 @@ class _$DetailsLoadingImpl implements _DetailsLoading {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return detailsLoading();
   }
@@ -2246,16 +2246,16 @@ class _$DetailsLoadingImpl implements _DetailsLoading {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return detailsLoading?.call();
   }
@@ -2267,16 +2267,16 @@ class _$DetailsLoadingImpl implements _DetailsLoading {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (detailsLoading != null) {
@@ -2433,16 +2433,16 @@ class _$DetailsLoadedImpl implements _DetailsLoaded {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
     return detailsLoaded(details);
   }
@@ -2454,16 +2454,16 @@ class _$DetailsLoadedImpl implements _DetailsLoaded {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
     return detailsLoaded?.call(details);
   }
@@ -2475,16 +2475,16 @@ class _$DetailsLoadedImpl implements _DetailsLoaded {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (detailsLoaded != null) {
@@ -2577,7 +2577,7 @@ abstract class _$$DetailsFailureImplCopyWith<$Res> {
           $Res Function(_$DetailsFailureImpl) then) =
       __$$DetailsFailureImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({String message});
+  $Res call({Failure failure});
 }
 
 /// @nodoc
@@ -2593,13 +2593,13 @@ class __$$DetailsFailureImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? message = null,
+    Object? failure = null,
   }) {
     return _then(_$DetailsFailureImpl(
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
+      failure: null == failure
+          ? _value.failure
+          : failure // ignore: cast_nullable_to_non_nullable
+              as Failure,
     ));
   }
 }
@@ -2607,14 +2607,14 @@ class __$$DetailsFailureImplCopyWithImpl<$Res>
 /// @nodoc
 
 class _$DetailsFailureImpl implements _DetailsFailure {
-  const _$DetailsFailureImpl({required this.message});
+  const _$DetailsFailureImpl({required this.failure});
 
   @override
-  final String message;
+  final Failure failure;
 
   @override
   String toString() {
-    return 'TripsState.detailsFailure(message: $message)';
+    return 'TripsState.detailsFailure(failure: $failure)';
   }
 
   @override
@@ -2622,11 +2622,11 @@ class _$DetailsFailureImpl implements _DetailsFailure {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$DetailsFailureImpl &&
-            (identical(other.message, message) || other.message == message));
+            (identical(other.failure, failure) || other.failure == failure));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, message);
+  int get hashCode => Object.hash(runtimeType, failure);
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.
@@ -2644,18 +2644,18 @@ class _$DetailsFailureImpl implements _DetailsFailure {
     required TResult Function(bool isLoadMore) tripsLoading,
     required TResult Function(List<TripEntity> trips, bool hasMore, int page)
         tripsLoaded,
-    required TResult Function(String message) tripsFailure,
+    required TResult Function(Failure failure) tripsFailure,
     required TResult Function() routesLoading,
     required TResult Function(List<TripRouteEntity> routes) routesLoaded,
-    required TResult Function(String message) routesFailure,
+    required TResult Function(Failure failure) routesFailure,
     required TResult Function() ticketActionLoading,
     required TResult Function(String message) ticketActionSuccess,
-    required TResult Function(String message) ticketActionFailure,
+    required TResult Function(Failure failure) ticketActionFailure,
     required TResult Function() detailsLoading,
     required TResult Function(Map<String, dynamic> details) detailsLoaded,
-    required TResult Function(String message) detailsFailure,
+    required TResult Function(Failure failure) detailsFailure,
   }) {
-    return detailsFailure(message);
+    return detailsFailure(failure);
   }
 
   @override
@@ -2665,18 +2665,18 @@ class _$DetailsFailureImpl implements _DetailsFailure {
     TResult? Function(bool isLoadMore)? tripsLoading,
     TResult? Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult? Function(String message)? tripsFailure,
+    TResult? Function(Failure failure)? tripsFailure,
     TResult? Function()? routesLoading,
     TResult? Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult? Function(String message)? routesFailure,
+    TResult? Function(Failure failure)? routesFailure,
     TResult? Function()? ticketActionLoading,
     TResult? Function(String message)? ticketActionSuccess,
-    TResult? Function(String message)? ticketActionFailure,
+    TResult? Function(Failure failure)? ticketActionFailure,
     TResult? Function()? detailsLoading,
     TResult? Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult? Function(String message)? detailsFailure,
+    TResult? Function(Failure failure)? detailsFailure,
   }) {
-    return detailsFailure?.call(message);
+    return detailsFailure?.call(failure);
   }
 
   @override
@@ -2686,20 +2686,20 @@ class _$DetailsFailureImpl implements _DetailsFailure {
     TResult Function(bool isLoadMore)? tripsLoading,
     TResult Function(List<TripEntity> trips, bool hasMore, int page)?
         tripsLoaded,
-    TResult Function(String message)? tripsFailure,
+    TResult Function(Failure failure)? tripsFailure,
     TResult Function()? routesLoading,
     TResult Function(List<TripRouteEntity> routes)? routesLoaded,
-    TResult Function(String message)? routesFailure,
+    TResult Function(Failure failure)? routesFailure,
     TResult Function()? ticketActionLoading,
     TResult Function(String message)? ticketActionSuccess,
-    TResult Function(String message)? ticketActionFailure,
+    TResult Function(Failure failure)? ticketActionFailure,
     TResult Function()? detailsLoading,
     TResult Function(Map<String, dynamic> details)? detailsLoaded,
-    TResult Function(String message)? detailsFailure,
+    TResult Function(Failure failure)? detailsFailure,
     required TResult orElse(),
   }) {
     if (detailsFailure != null) {
-      return detailsFailure(message);
+      return detailsFailure(failure);
     }
     return orElse();
   }
@@ -2770,10 +2770,10 @@ class _$DetailsFailureImpl implements _DetailsFailure {
 }
 
 abstract class _DetailsFailure implements TripsState {
-  const factory _DetailsFailure({required final String message}) =
+  const factory _DetailsFailure({required final Failure failure}) =
       _$DetailsFailureImpl;
 
-  String get message;
+  Failure get failure;
 
   /// Create a copy of TripsState
   /// with the given fields replaced by the non-null parameter values.

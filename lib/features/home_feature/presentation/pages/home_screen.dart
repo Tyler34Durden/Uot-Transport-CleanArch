@@ -208,7 +208,7 @@ class _CleanHomeScreenState extends State<CleanHomeScreen> {
                             else if (errorMessage != null && todayTrips.isEmpty)
                               Center(
                                 child: Text(
-                                  errorMessage,
+                                  errorMessage.message,
                                   style: TextStyle(fontSize: width * 0.04),
                                   textAlign: TextAlign.center,
                                 ),

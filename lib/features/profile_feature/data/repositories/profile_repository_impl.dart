@@ -1,6 +1,6 @@
 import 'package:dartz/dartz.dart';
-import 'package:dio/dio.dart';
 import 'package:uot_transport/core/error/failures.dart';
+import 'package:uot_transport/core/error/error_mapper.dart';
 import 'package:uot_transport/core/token_storage.dart';
 
 import '../../domain/entities/user_profile_entity.dart';
@@ -41,20 +41,7 @@ class ProfileRepositoryImpl implements ProfileRepository {
     return Right(cached?.toEntity());
   }
 
-  Failure _mapError(dynamic e) {
-    if (e is Failure) return e;
-    if (e is DioException) {
-      final data = e.response?.data;
-      if (data is Map && data['message'] != null) {
-        return ApiFailure(
-          message: data['message'].toString(),
-          statusCode: e.response?.statusCode ?? 500,
-        );
-      }
-      return ApiFailure(message: e.message ?? 'Unknown error', statusCode: e.response?.statusCode ?? 500);
-    }
-    return ApiFailure(message: e.toString(), statusCode: 500);
-  }
+  Failure _mapError(dynamic e) => ErrorMapper.toFailure(e);
 
   @override
   ResultFuture<UserProfileEntity> fetchUserProfile({required int userId}) async {

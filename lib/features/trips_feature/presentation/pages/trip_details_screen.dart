@@ -60,9 +60,9 @@ class _TripDetailsScreenState extends State<TripDetailsScreen> {
                 ticketActionSuccess: (message) {
                   _showConfirmationDialog(context, width, height);
                 },
-                ticketActionFailure: (message) {
+                ticketActionFailure: (failure) {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text(message)),
+                    SnackBar(content: Text(failure.message)),
                   );
                 },
               );
@@ -70,9 +70,9 @@ class _TripDetailsScreenState extends State<TripDetailsScreen> {
             builder: (context, state) {
               return state.maybeWhen(
                 detailsLoading: () => const Center(child: DTLoading()),
-                detailsFailure: (message) => Center(
+                detailsFailure: (failure) => Center(
                   child: Text(
-                    'Error: $message',
+                    'Error: ${failure.message}',
                     style: TextStyle(fontSize: width * 0.045),
                   ),
                 ),

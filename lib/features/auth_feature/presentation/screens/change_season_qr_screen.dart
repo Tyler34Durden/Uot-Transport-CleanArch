@@ -53,9 +53,9 @@ class _ChangeSeasonQrScreenState extends State<ChangeSeasonQrScreen> {
                     );
                   });
                 },
-                failure: (message) {
+                failure: (failure) {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text(message)),
+                    SnackBar(content: Text(failure.message)),
                   );
                 },
               );

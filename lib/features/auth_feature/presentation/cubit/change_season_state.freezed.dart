@@ -21,7 +21,7 @@ mixin _$ChangeSeasonState {
     required TResult Function() initial,
     required TResult Function() loading,
     required TResult Function() success,
-    required TResult Function(String message) failure,
+    required TResult Function(Failure failure) failure,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -29,7 +29,7 @@ mixin _$ChangeSeasonState {
     TResult? Function()? initial,
     TResult? Function()? loading,
     TResult? Function()? success,
-    TResult? Function(String message)? failure,
+    TResult? Function(Failure failure)? failure,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
@@ -37,7 +37,7 @@ mixin _$ChangeSeasonState {
     TResult Function()? initial,
     TResult Function()? loading,
     TResult Function()? success,
-    TResult Function(String message)? failure,
+    TResult Function(Failure failure)? failure,
     required TResult orElse(),
   }) =>
       throw _privateConstructorUsedError;
@@ -134,7 +134,7 @@ class _$ChangeSeasonInitialImpl implements _ChangeSeasonInitial {
     required TResult Function() initial,
     required TResult Function() loading,
     required TResult Function() success,
-    required TResult Function(String message) failure,
+    required TResult Function(Failure failure) failure,
   }) {
     return initial();
   }
@@ -145,7 +145,7 @@ class _$ChangeSeasonInitialImpl implements _ChangeSeasonInitial {
     TResult? Function()? initial,
     TResult? Function()? loading,
     TResult? Function()? success,
-    TResult? Function(String message)? failure,
+    TResult? Function(Failure failure)? failure,
   }) {
     return initial?.call();
   }
@@ -156,7 +156,7 @@ class _$ChangeSeasonInitialImpl implements _ChangeSeasonInitial {
     TResult Function()? initial,
     TResult Function()? loading,
     TResult Function()? success,
-    TResult Function(String message)? failure,
+    TResult Function(Failure failure)? failure,
     required TResult orElse(),
   }) {
     if (initial != null) {
@@ -252,7 +252,7 @@ class _$ChangeSeasonLoadingImpl implements _ChangeSeasonLoading {
     required TResult Function() initial,
     required TResult Function() loading,
     required TResult Function() success,
-    required TResult Function(String message) failure,
+    required TResult Function(Failure failure) failure,
   }) {
     return loading();
   }
@@ -263,7 +263,7 @@ class _$ChangeSeasonLoadingImpl implements _ChangeSeasonLoading {
     TResult? Function()? initial,
     TResult? Function()? loading,
     TResult? Function()? success,
-    TResult? Function(String message)? failure,
+    TResult? Function(Failure failure)? failure,
   }) {
     return loading?.call();
   }
@@ -274,7 +274,7 @@ class _$ChangeSeasonLoadingImpl implements _ChangeSeasonLoading {
     TResult Function()? initial,
     TResult Function()? loading,
     TResult Function()? success,
-    TResult Function(String message)? failure,
+    TResult Function(Failure failure)? failure,
     required TResult orElse(),
   }) {
     if (loading != null) {
@@ -370,7 +370,7 @@ class _$ChangeSeasonSuccessImpl implements _ChangeSeasonSuccess {
     required TResult Function() initial,
     required TResult Function() loading,
     required TResult Function() success,
-    required TResult Function(String message) failure,
+    required TResult Function(Failure failure) failure,
   }) {
     return success();
   }
@@ -381,7 +381,7 @@ class _$ChangeSeasonSuccessImpl implements _ChangeSeasonSuccess {
     TResult? Function()? initial,
     TResult? Function()? loading,
     TResult? Function()? success,
-    TResult? Function(String message)? failure,
+    TResult? Function(Failure failure)? failure,
   }) {
     return success?.call();
   }
@@ -392,7 +392,7 @@ class _$ChangeSeasonSuccessImpl implements _ChangeSeasonSuccess {
     TResult Function()? initial,
     TResult Function()? loading,
     TResult Function()? success,
-    TResult Function(String message)? failure,
+    TResult Function(Failure failure)? failure,
     required TResult orElse(),
   }) {
     if (success != null) {
@@ -449,7 +449,7 @@ abstract class _$$ChangeSeasonFailureImplCopyWith<$Res> {
           $Res Function(_$ChangeSeasonFailureImpl) then) =
       __$$ChangeSeasonFailureImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({String message});
+  $Res call({Failure failure});
 }
 
 /// @nodoc
@@ -465,13 +465,13 @@ class __$$ChangeSeasonFailureImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? message = null,
+    Object? failure = null,
   }) {
     return _then(_$ChangeSeasonFailureImpl(
-      message: null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
+      failure: null == failure
+          ? _value.failure
+          : failure // ignore: cast_nullable_to_non_nullable
+              as Failure,
     ));
   }
 }
@@ -479,14 +479,14 @@ class __$$ChangeSeasonFailureImplCopyWithImpl<$Res>
 /// @nodoc
 
 class _$ChangeSeasonFailureImpl implements _ChangeSeasonFailure {
-  const _$ChangeSeasonFailureImpl({required this.message});
+  const _$ChangeSeasonFailureImpl({required this.failure});
 
   @override
-  final String message;
+  final Failure failure;
 
   @override
   String toString() {
-    return 'ChangeSeasonState.failure(message: $message)';
+    return 'ChangeSeasonState.failure(failure: $failure)';
   }
 
   @override
@@ -494,11 +494,11 @@ class _$ChangeSeasonFailureImpl implements _ChangeSeasonFailure {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$ChangeSeasonFailureImpl &&
-            (identical(other.message, message) || other.message == message));
+            (identical(other.failure, failure) || other.failure == failure));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, message);
+  int get hashCode => Object.hash(runtimeType, failure);
 
   /// Create a copy of ChangeSeasonState
   /// with the given fields replaced by the non-null parameter values.
@@ -515,9 +515,9 @@ class _$ChangeSeasonFailureImpl implements _ChangeSeasonFailure {
     required TResult Function() initial,
     required TResult Function() loading,
     required TResult Function() success,
-    required TResult Function(String message) failure,
+    required TResult Function(Failure failure) failure,
   }) {
-    return failure(message);
+    return failure(this.failure);
   }
 
   @override
@@ -526,9 +526,9 @@ class _$ChangeSeasonFailureImpl implements _ChangeSeasonFailure {
     TResult? Function()? initial,
     TResult? Function()? loading,
     TResult? Function()? success,
-    TResult? Function(String message)? failure,
+    TResult? Function(Failure failure)? failure,
   }) {
-    return failure?.call(message);
+    return failure?.call(this.failure);
   }
 
   @override
@@ -537,11 +537,11 @@ class _$ChangeSeasonFailureImpl implements _ChangeSeasonFailure {
     TResult Function()? initial,
     TResult Function()? loading,
     TResult Function()? success,
-    TResult Function(String message)? failure,
+    TResult Function(Failure failure)? failure,
     required TResult orElse(),
   }) {
     if (failure != null) {
-      return failure(message);
+      return failure(this.failure);
     }
     return orElse();
   }
@@ -585,10 +585,10 @@ class _$ChangeSeasonFailureImpl implements _ChangeSeasonFailure {
 }
 
 abstract class _ChangeSeasonFailure implements ChangeSeasonState {
-  const factory _ChangeSeasonFailure({required final String message}) =
+  const factory _ChangeSeasonFailure({required final Failure failure}) =
       _$ChangeSeasonFailureImpl;
 
-  String get message;
+  Failure get failure;
 
   /// Create a copy of ChangeSeasonState
   /// with the given fields replaced by the non-null parameter values.

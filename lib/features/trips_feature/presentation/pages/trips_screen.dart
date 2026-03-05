@@ -103,7 +103,7 @@ class _TripsScreenState extends State<TripsScreen> {
                   builder: (context, state) {
                     // cache last backend message for the "empty" case.
                     state.maybeWhen(
-                      tripsFailure: (message) => _lastServerMessage = message,
+                      tripsFailure: (failure) => _lastServerMessage = failure.message,
                       orElse: () {},
                     );
 
@@ -158,7 +158,8 @@ class _TripsScreenState extends State<TripsScreen> {
                           ],
                         );
                       },
-                      tripsFailure: (message) {
+                      tripsFailure: (failure) {
+                        final message = failure.message;
                         final isNoRouteToHost = message.contains('No route to host');
                         if (isNoRouteToHost) {
                           return Center(

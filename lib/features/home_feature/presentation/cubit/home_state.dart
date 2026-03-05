@@ -1,4 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:uot_transport/core/error/failures.dart';
 import 'package:uot_transport/features/home_feature/domain/entities/advertising_entity.dart';
 import 'package:uot_transport/features/home_feature/domain/entities/home_trip_entity.dart';
 import 'package:uot_transport/features/station_feature/domain/entities/station_entity.dart';
@@ -24,7 +25,7 @@ class HomeState with _$HomeState {
   }) = _Loaded;
 
   const factory HomeState.failure({
-    required String message,
+    required Failure failure,
     @Default(<AdvertisingEntity>[]) List<AdvertisingEntity> advertisings,
     @Default(<StationEntity>[]) List<StationEntity> stations,
     @Default(<HomeTripEntity>[]) List<HomeTripEntity> myTrips,

@@ -1,4 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:uot_transport/core/error/failures.dart';
 
 import '../../domain/entities/advertising_entity.dart';
 import '../../domain/entities/home_trip_entity.dart';
@@ -63,11 +64,11 @@ class HomeCubit extends Cubit<HomeState> {
     final stationsResult = await _getStations(token: token);
     final myTripsResult = await _getMyTrips(token: token);
 
-    String? error;
+    Failure? error;
 
     final advertisings = advertisingsResult.fold(
       (failure) {
-        error ??= failure.message;
+        error ??= failure;
         return const <AdvertisingEntity>[];
       },
       (ads) => ads,
@@ -75,7 +76,7 @@ class HomeCubit extends Cubit<HomeState> {
 
     final stations = stationsResult.fold(
       (failure) {
-        error ??= failure.message;
+        error ??= failure;
         return const <StationEntity>[];
       },
       (stations) => stations,
@@ -83,7 +84,7 @@ class HomeCubit extends Cubit<HomeState> {
 
     final myTrips = myTripsResult.fold(
       (failure) {
-        error ??= failure.message;
+        error ??= failure;
         return const <HomeTripEntity>[];
       },
       (trips) => trips,
@@ -91,7 +92,7 @@ class HomeCubit extends Cubit<HomeState> {
 
     if (error != null) {
       emit(HomeState.failure(
-        message: error!,
+        failure: error!,
         advertisings: advertisings,
         stations: stations,
         myTrips: myTrips,
@@ -145,7 +146,7 @@ class HomeCubit extends Cubit<HomeState> {
     result.fold(
       (failure) {
         emit(HomeState.failure(
-          message: failure.message,
+          failure: failure,
           advertisings: currentAds,
           stations: currentStations,
           myTrips: currentMyTrips,

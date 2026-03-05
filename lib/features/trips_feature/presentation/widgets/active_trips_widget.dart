@@ -52,14 +52,14 @@ class _ActiveTripsWidgetState extends State<ActiveTripsWidget> {
                     SnackBar(content: Text(message)),
                   );
                 },
-                ticketActionFailure: (message) {
+                ticketActionFailure: (failure) {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text(message)),
+                    SnackBar(content: Text(failure.message)),
                   );
                 },
-                routesFailure: (message) {
+                routesFailure: (failure) {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text(message)),
+                    SnackBar(content: Text(failure.message)),
                   );
                 },
               );

@@ -24,7 +24,7 @@ class ChangeSeasonCubit extends Cubit<ChangeSeasonState> {
     emit(const ChangeSeasonState.loading());
     final result = await sendOtpUseCase(ChangeSeasonSendRequest(email: email));
     result.fold(
-      (failure) => emit(ChangeSeasonState.failure(message: failure.message)),
+      (failure) => emit(ChangeSeasonState.failure(failure: failure)),
       (_) => emit(const ChangeSeasonState.success()),
     );
   }
@@ -35,7 +35,7 @@ class ChangeSeasonCubit extends Cubit<ChangeSeasonState> {
       ChangeSeasonOtpRequest(email: email, otp: otp),
     );
     result.fold(
-      (failure) => emit(ChangeSeasonState.failure(message: failure.message)),
+      (failure) => emit(ChangeSeasonState.failure(failure: failure)),
       (_) => emit(const ChangeSeasonState.success()),
     );
   }
@@ -44,7 +44,7 @@ class ChangeSeasonCubit extends Cubit<ChangeSeasonState> {
     emit(const ChangeSeasonState.loading());
     final result = await updateSemesterUseCase(request);
     result.fold(
-      (failure) => emit(ChangeSeasonState.failure(message: failure.message)),
+      (failure) => emit(ChangeSeasonState.failure(failure: failure)),
       (_) => emit(const ChangeSeasonState.success()),
     );
   }
