@@ -1,16 +1,53 @@
-# uot_transport
+# UOT Transport – Clean Architecture
 
-A new Flutter project.
+The [UOT Transport student app](https://github.com/Tyler34Durden/Uot-Transport-Flutter) rebuilt with **Clean Architecture**. It has the same features (booking University of Tripoli bus trips, boarding by QR code, live bus tracking), but the code is split into clear layers so it is easier to test, change and grow.
 
-## Getting Started
+I made this version to learn Clean Architecture properly, following [Reso Coder's approach](https://resocoder.com/flutter-clean-architecture-tdd/), and applied it to a real app instead of a tutorial example.
 
-This project is a starting point for a Flutter application.
+## How it is organised
 
-A few resources to get you started if this is your first Flutter project:
+Each feature has three layers, and dependencies only point inwards:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```text
+lib/
+  core/                     Shared code: API client, error handling, dependency injection, token storage
+  features/
+    auth_feature/
+      domain/               Entities, repository contracts, use cases (pure Dart, no Flutter)
+      data/                 Remote data sources, models, repository implementations
+      presentation/         Cubits, states, form inputs, screens
+    home_feature/
+    station_feature/
+    trips_feature/
+    profile_feature/
+    notifications_feature/
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Domain:** business rules only. Every action is a use case, such as `LoginUseCase` or `ChangeSeasonSendOtpUseCase`.
+- **Data:** talks to the Laravel API with Dio and maps JSON to domain entities.
+- **Presentation:** Cubits call use cases and expose immutable states to the UI.
+
+## What changed from the first version
+
+| | First version | This version |
+|---|---|---|
+| Structure | Model / view / view-model per feature | Domain / data / presentation per feature |
+| Dependencies | Created inside widgets and cubits | Injected with `get_it` |
+| Errors | Exceptions caught in the UI | `Either<Failure, T>` with `dartz`, mapped in one place |
+| State | Hand-written state classes | Immutable states generated with `freezed` |
+| Forms | Checked inside screens | Validated input types with `formz` |
+| Tokens | `shared_preferences` | `flutter_secure_storage` |
+
+## Tech stack
+
+Flutter · Dart · Bloc / Cubit · get_it · dartz · freezed · json_serializable · formz · Dio · Firebase Cloud Messaging · Google Maps · mobile_scanner · Laravel Echo / Socket.IO
+
+## Run it
+
+```bash
+flutter pub get
+dart run build_runner build --delete-conflicting-outputs
+flutter run
+```
+
+The API base URL is set in `lib/core/network_config.dart`.
